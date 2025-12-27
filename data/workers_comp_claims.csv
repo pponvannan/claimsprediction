@@ -1,0 +1,1001 @@
+claim_id,age,gender,occupation,injury_type,body_part,state,days_to_report,prior_claims,weekly_wage,medical_treatment_type,attorney_involved,severity
+WC0001,56,M,Healthcare,Concussion,Wrist,MI,1,0,921,Physical Therapy,Yes,Indemnity
+WC0002,69,F,Construction,Laceration,Finger,OH,3,0,1921,Emergency,Yes,Medical Only
+WC0003,46,M,Warehouse,Laceration,Hand,NC,7,1,774,Doctor Visit,No,Medical Only
+WC0004,32,F,Healthcare,Concussion,Neck,FL,0,1,1942,Doctor Visit,No,Medical Only
+WC0005,60,M,Office,Contusion,Ankle,PA,4,0,1113,Physical Therapy,No,Medical Only
+WC0006,25,F,Construction,Fracture,Hand,TX,0,1,549,Emergency,No,Indemnity
+WC0007,38,M,Manufacturing,Fracture,Finger,FL,0,0,1647,Doctor Visit,No,Medical Only
+WC0008,56,M,Manufacturing,Burn,Knee,TX,0,0,1150,Physical Therapy,No,Indemnity
+WC0009,36,M,Transportation,Concussion,Back,MI,8,1,1440,Emergency,No,Medical Only
+WC0010,40,F,Construction,Strain,Hand,IL,0,1,1589,Physical Therapy,No,Indemnity
+WC0011,28,F,Manufacturing,Contusion,Hand,OH,0,1,1235,Emergency,Yes,Indemnity
+WC0012,28,F,Warehouse,Fracture,Back,CA,2,1,863,Doctor Visit,No,Medical Only
+WC0013,41,M,Retail,Sprain,Ankle,MI,9,1,1490,Physical Therapy,No,Medical Only
+WC0014,70,F,Manufacturing,Crush,Hand,MI,1,0,1100,Doctor Visit,No,Medical Only
+WC0015,53,M,Construction,Sprain,Back,OH,2,0,1374,Urgent Care,No,Medical Only
+WC0016,57,M,Warehouse,Sprain,Back,MI,0,0,300,Emergency,No,Indemnity
+WC0017,41,M,Construction,Fracture,Back,PA,2,0,1278,Physical Therapy,No,Indemnity
+WC0018,20,F,Office,Contusion,Leg,PA,4,2,844,Doctor Visit,No,Medical Only
+WC0019,39,M,Office,Concussion,Finger,GA,4,1,1761,Emergency,Yes,Medical Only
+WC0020,70,M,Construction,Sprain,Leg,GA,2,0,1349,Doctor Visit,No,Medical Only
+WC0021,19,F,Office,Laceration,Knee,PA,1,1,1195,Doctor Visit,No,Indemnity
+WC0022,41,M,Construction,Contusion,Eye,NY,0,1,1294,Emergency,No,Medical Only
+WC0023,61,M,Manufacturing,Concussion,Neck,IL,2,1,700,Emergency,Yes,Indemnity
+WC0024,47,M,Transportation,Fracture,Leg,TX,0,0,1749,Emergency,No,Indemnity
+WC0025,55,M,Hospitality,Laceration,Leg,IL,7,0,1896,Doctor Visit,No,Medical Only
+WC0026,19,M,Healthcare,Laceration,Eye,NC,16,3,1257,Doctor Visit,Yes,Indemnity
+WC0027,38,M,Retail,Crush,Finger,MI,17,0,1736,Doctor Visit,No,Medical Only
+WC0028,50,F,Construction,Laceration,Eye,CA,10,0,872,Physical Therapy,No,Medical Only
+WC0029,29,M,Construction,Fracture,Neck,MI,4,0,781,Physical Therapy,No,Indemnity
+WC0030,39,M,Construction,Contusion,Wrist,IL,6,0,1116,Doctor Visit,No,Medical Only
+WC0031,61,F,Construction,Strain,Back,PA,1,1,1273,Emergency,No,Indemnity
+WC0032,42,M,Manufacturing,Fracture,Head,OH,4,0,942,Doctor Visit,Yes,Medical Only
+WC0033,66,M,Manufacturing,Crush,Arm,NC,3,0,1315,Urgent Care,No,Indemnity
+WC0034,44,M,Manufacturing,Sprain,Neck,PA,3,0,1222,Doctor Visit,Yes,Medical Only
+WC0035,59,M,Construction,Burn,Knee,IL,7,0,700,Doctor Visit,No,Indemnity
+WC0036,45,M,Retail,Laceration,Ankle,OH,1,1,1307,Urgent Care,Yes,Indemnity
+WC0037,33,F,Transportation,Strain,Knee,CA,1,1,1445,Physical Therapy,No,Indemnity
+WC0038,32,F,Manufacturing,Laceration,Back,IL,12,0,1168,Emergency,No,Medical Only
+WC0039,64,M,Warehouse,Crush,Neck,TX,0,0,1561,Doctor Visit,No,Indemnity
+WC0040,68,M,Hospitality,Strain,Knee,FL,3,2,613,Emergency,No,Indemnity
+WC0041,61,M,Construction,Contusion,Knee,OH,12,0,1287,Physical Therapy,No,Medical Only
+WC0042,69,F,Transportation,Strain,Eye,IL,4,0,631,Emergency,Yes,Indemnity
+WC0043,20,M,Healthcare,Strain,Wrist,PA,3,1,654,Emergency,Yes,Indemnity
+WC0044,54,M,Retail,Fracture,Wrist,TX,1,0,847,Urgent Care,No,Indemnity
+WC0045,68,M,Manufacturing,Laceration,Neck,NY,2,0,723,Urgent Care,No,Indemnity
+WC0046,24,M,Retail,Concussion,Back,OH,9,0,880,Emergency,No,Medical Only
+WC0047,38,F,Manufacturing,Fracture,Leg,TX,4,0,1014,Doctor Visit,No,Indemnity
+WC0048,26,M,Retail,Strain,Shoulder,PA,3,0,1434,Urgent Care,No,Indemnity
+WC0049,56,F,Healthcare,Concussion,Hand,IL,0,0,971,Emergency,No,Medical Only
+WC0050,35,M,Office,Fracture,Arm,MI,0,1,465,Urgent Care,No,Medical Only
+WC0051,21,F,Retail,Contusion,Hand,CA,16,0,1556,Physical Therapy,Yes,Indemnity
+WC0052,42,M,Office,Laceration,Finger,MI,2,1,765,Doctor Visit,No,Medical Only
+WC0053,31,M,Construction,Burn,Head,FL,4,0,1076,Doctor Visit,No,Indemnity
+WC0054,67,F,Construction,Fracture,Wrist,TX,0,0,1278,Doctor Visit,No,Indemnity
+WC0055,26,F,Transportation,Fracture,Neck,FL,5,0,1179,Urgent Care,Yes,Indemnity
+WC0056,43,F,Manufacturing,Contusion,Hand,CA,13,0,1537,Emergency,No,Indemnity
+WC0057,70,M,Construction,Strain,Back,TX,4,0,1291,Urgent Care,No,Medical Only
+WC0058,19,F,Construction,Strain,Arm,GA,0,0,755,Physical Therapy,Yes,Indemnity
+WC0059,37,M,Construction,Burn,Hand,PA,4,1,1971,Surgery,No,Indemnity
+WC0060,45,F,Warehouse,Fracture,Arm,TX,7,0,1177,Doctor Visit,No,Indemnity
+WC0061,64,M,Healthcare,Contusion,Ankle,PA,2,0,1041,Emergency,No,Medical Only
+WC0062,24,F,Warehouse,Sprain,Back,MI,10,1,1485,Emergency,Yes,Indemnity
+WC0063,61,F,Healthcare,Amputation,Head,NC,5,1,1199,Urgent Care,No,Indemnity
+WC0064,25,F,Retail,Strain,Shoulder,OH,11,0,1259,Doctor Visit,No,Indemnity
+WC0065,64,M,Manufacturing,Strain,Eye,NC,4,0,2096,Emergency,No,Indemnity
+WC0066,52,M,Healthcare,Concussion,Knee,IL,0,0,989,Physical Therapy,Yes,Indemnity
+WC0067,31,F,Construction,Fracture,Arm,OH,1,0,972,Urgent Care,Yes,Indemnity
+WC0068,34,M,Hospitality,Strain,Head,OH,1,0,1146,Physical Therapy,No,Medical Only
+WC0069,53,F,Transportation,Sprain,Back,NY,11,0,1528,Physical Therapy,Yes,Indemnity
+WC0070,67,F,Manufacturing,Amputation,Arm,OH,7,0,497,Physical Therapy,No,Indemnity
+WC0071,57,M,Warehouse,Sprain,Arm,CA,5,0,313,Doctor Visit,No,Medical Only
+WC0072,21,F,Transportation,Strain,Leg,NC,1,1,865,Doctor Visit,No,Medical Only
+WC0073,19,M,Healthcare,Crush,Leg,MI,1,2,446,Doctor Visit,No,Indemnity
+WC0074,23,F,Construction,Fracture,Eye,PA,7,0,930,Doctor Visit,Yes,Indemnity
+WC0075,59,F,Retail,Laceration,Head,IL,3,0,1300,Doctor Visit,Yes,Medical Only
+WC0076,21,M,Retail,Strain,Back,OH,1,1,743,Surgery,Yes,Indemnity
+WC0077,46,M,Construction,Laceration,Eye,IL,4,2,529,Doctor Visit,No,Indemnity
+WC0078,35,F,Construction,Sprain,Leg,MI,0,0,1127,Physical Therapy,No,Medical Only
+WC0079,43,M,Transportation,Sprain,Finger,IL,1,0,1445,Physical Therapy,Yes,Indemnity
+WC0080,61,M,Construction,Fracture,Shoulder,MI,3,1,422,Emergency,No,Indemnity
+WC0081,51,M,Healthcare,Crush,Eye,OH,0,0,1428,Emergency,No,Medical Only
+WC0082,27,M,Warehouse,Burn,Neck,MI,20,1,1426,Doctor Visit,No,Indemnity
+WC0083,53,M,Hospitality,Fracture,Eye,OH,1,1,1481,Doctor Visit,Yes,Indemnity
+WC0084,31,M,Manufacturing,Laceration,Back,NY,0,0,1587,Physical Therapy,No,Medical Only
+WC0085,48,M,Hospitality,Laceration,Back,NY,1,1,1980,Urgent Care,Yes,Indemnity
+WC0086,65,F,Construction,Sprain,Finger,MI,7,0,957,Doctor Visit,No,Indemnity
+WC0087,32,M,Construction,Laceration,Wrist,NY,2,0,1143,Doctor Visit,No,Medical Only
+WC0088,25,M,Healthcare,Sprain,Wrist,PA,4,0,933,Emergency,No,Medical Only
+WC0089,31,M,Manufacturing,Sprain,Leg,PA,0,0,1100,Doctor Visit,No,Medical Only
+WC0090,40,M,Manufacturing,Strain,Neck,NY,0,0,1713,Physical Therapy,No,Indemnity
+WC0091,57,M,Retail,Sprain,Leg,NY,2,0,561,Emergency,No,Medical Only
+WC0092,38,F,Construction,Contusion,Ankle,GA,8,0,755,Doctor Visit,Yes,Indemnity
+WC0093,33,F,Construction,Burn,Ankle,GA,10,2,1650,Doctor Visit,No,Medical Only
+WC0094,62,M,Retail,Burn,Knee,OH,0,0,1508,Emergency,No,Indemnity
+WC0095,35,F,Office,Contusion,Ankle,MI,3,0,954,Emergency,No,Medical Only
+WC0096,64,F,Healthcare,Burn,Wrist,FL,12,0,1441,Surgery,No,Indemnity
+WC0097,70,M,Manufacturing,Crush,Shoulder,FL,2,1,1236,Urgent Care,No,Indemnity
+WC0098,41,F,Manufacturing,Contusion,Ankle,NY,8,0,1700,Emergency,Yes,Indemnity
+WC0099,43,F,Construction,Burn,Leg,IL,0,0,1129,Emergency,No,Indemnity
+WC0100,42,M,Construction,Strain,Arm,NY,13,0,1510,Doctor Visit,Yes,Indemnity
+WC0101,62,M,Transportation,Contusion,Back,GA,6,1,2156,Doctor Visit,No,Indemnity
+WC0102,58,F,Manufacturing,Sprain,Shoulder,OH,14,2,1339,Doctor Visit,Yes,Indemnity
+WC0103,46,F,Construction,Sprain,Shoulder,NY,5,0,1119,Emergency,No,Medical Only
+WC0104,32,M,Office,Sprain,Eye,NC,2,1,1388,Physical Therapy,No,Indemnity
+WC0105,62,F,Healthcare,Crush,Leg,IL,13,0,953,Urgent Care,No,Indemnity
+WC0106,18,F,Healthcare,Strain,Back,NC,1,0,2055,Urgent Care,No,Indemnity
+WC0107,42,F,Construction,Concussion,Wrist,OH,2,1,1172,Doctor Visit,No,Medical Only
+WC0108,24,F,Construction,Contusion,Shoulder,OH,6,1,990,Urgent Care,Yes,Indemnity
+WC0109,26,F,Construction,Laceration,Knee,PA,7,2,765,Physical Therapy,Yes,Indemnity
+WC0110,41,M,Construction,Fracture,Leg,TX,13,0,1538,Physical Therapy,No,Indemnity
+WC0111,18,M,Healthcare,Contusion,Shoulder,NC,1,1,1446,Urgent Care,No,Indemnity
+WC0112,61,F,Transportation,Contusion,Neck,PA,7,1,901,Physical Therapy,No,Medical Only
+WC0113,25,F,Office,Concussion,Head,GA,6,1,1330,Physical Therapy,No,Indemnity
+WC0114,41,M,Transportation,Sprain,Eye,CA,0,0,496,Physical Therapy,No,Medical Only
+WC0115,28,M,Manufacturing,Burn,Back,IL,2,0,1173,Emergency,No,Indemnity
+WC0116,68,F,Healthcare,Contusion,Ankle,CA,1,0,1281,Doctor Visit,No,Medical Only
+WC0117,34,M,Manufacturing,Contusion,Shoulder,MI,1,0,1782,Urgent Care,No,Indemnity
+WC0118,25,F,Retail,Burn,Leg,GA,20,0,791,Physical Therapy,No,Medical Only
+WC0119,52,F,Retail,Strain,Ankle,GA,5,0,588,Emergency,No,Indemnity
+WC0120,52,F,Construction,Sprain,Head,CA,6,0,741,Doctor Visit,No,Indemnity
+WC0121,50,M,Manufacturing,Strain,Knee,NC,18,1,565,Urgent Care,Yes,Indemnity
+WC0122,22,M,Warehouse,Contusion,Ankle,TX,2,1,1634,Urgent Care,No,Medical Only
+WC0123,59,M,Construction,Crush,Neck,NC,8,0,1719,Doctor Visit,No,Indemnity
+WC0124,56,M,Construction,Strain,Wrist,CA,2,1,1228,Physical Therapy,No,Medical Only
+WC0125,58,M,Manufacturing,Sprain,Shoulder,MI,10,2,1588,Doctor Visit,No,Medical Only
+WC0126,45,M,Transportation,Sprain,Hand,NC,0,1,1153,Physical Therapy,No,Medical Only
+WC0127,24,M,Healthcare,Concussion,Hand,FL,14,0,1061,Urgent Care,No,Medical Only
+WC0128,26,M,Office,Burn,Ankle,NC,1,1,966,Doctor Visit,No,Indemnity
+WC0129,25,M,Construction,Amputation,Finger,OH,1,1,975,Doctor Visit,No,Indemnity
+WC0130,29,M,Healthcare,Sprain,Back,PA,7,0,480,Emergency,No,Medical Only
+WC0131,51,M,Manufacturing,Contusion,Eye,IL,2,0,1205,Doctor Visit,No,Medical Only
+WC0132,50,F,Transportation,Strain,Hand,NC,4,1,1083,Doctor Visit,No,Indemnity
+WC0133,65,F,Healthcare,Concussion,Finger,TX,2,0,1398,Doctor Visit,No,Indemnity
+WC0134,40,M,Construction,Sprain,Hand,TX,6,1,1137,Doctor Visit,Yes,Indemnity
+WC0135,41,F,Construction,Strain,Finger,NC,1,1,1034,Doctor Visit,No,Medical Only
+WC0136,54,M,Construction,Burn,Back,NY,0,1,751,Emergency,Yes,Indemnity
+WC0137,52,F,Manufacturing,Fracture,Arm,GA,1,0,1128,Emergency,Yes,Indemnity
+WC0138,61,M,Manufacturing,Contusion,Hand,NC,3,0,1395,Doctor Visit,No,Medical Only
+WC0139,57,F,Healthcare,Contusion,Neck,GA,0,1,642,Urgent Care,No,Indemnity
+WC0140,39,F,Retail,Concussion,Head,FL,2,1,1134,Emergency,Yes,Medical Only
+WC0141,44,F,Manufacturing,Laceration,Shoulder,CA,2,0,1193,Urgent Care,No,Medical Only
+WC0142,52,F,Construction,Sprain,Finger,FL,0,0,812,Doctor Visit,Yes,Indemnity
+WC0143,18,M,Construction,Fracture,Head,NC,4,1,864,Urgent Care,No,Medical Only
+WC0144,52,M,Hospitality,Laceration,Shoulder,TX,10,2,1192,Doctor Visit,No,Medical Only
+WC0145,54,F,Construction,Sprain,Leg,NY,0,0,646,Doctor Visit,No,Medical Only
+WC0146,64,M,Healthcare,Strain,Leg,MI,4,1,1239,Urgent Care,No,Medical Only
+WC0147,31,F,Transportation,Laceration,Eye,GA,5,1,741,Physical Therapy,No,Medical Only
+WC0148,20,M,Healthcare,Concussion,Head,PA,2,0,1525,Doctor Visit,No,Medical Only
+WC0149,18,M,Hospitality,Concussion,Back,GA,6,1,2035,Doctor Visit,No,Medical Only
+WC0150,22,M,Manufacturing,Contusion,Finger,OH,2,0,755,Doctor Visit,No,Medical Only
+WC0151,43,M,Warehouse,Concussion,Knee,IL,3,0,1313,Emergency,No,Indemnity
+WC0152,31,F,Construction,Strain,Leg,NC,0,0,809,Doctor Visit,No,Indemnity
+WC0153,56,M,Construction,Burn,Back,FL,5,0,1516,Urgent Care,No,Indemnity
+WC0154,44,M,Healthcare,Sprain,Head,PA,5,1,593,Physical Therapy,No,Indemnity
+WC0155,26,M,Warehouse,Laceration,Leg,TX,0,0,1292,Physical Therapy,Yes,Medical Only
+WC0156,32,M,Transportation,Burn,Leg,TX,2,1,750,Doctor Visit,No,Medical Only
+WC0157,32,F,Construction,Crush,Knee,TX,19,0,1017,Urgent Care,No,Indemnity
+WC0158,43,M,Manufacturing,Laceration,Hand,MI,2,2,687,Emergency,No,Medical Only
+WC0159,59,M,Warehouse,Crush,Ankle,OH,3,1,1428,Urgent Care,No,Medical Only
+WC0160,30,M,Manufacturing,Contusion,Head,TX,12,1,765,Doctor Visit,No,Medical Only
+WC0161,68,F,Transportation,Fracture,Eye,TX,6,0,1320,Urgent Care,Yes,Indemnity
+WC0162,49,M,Transportation,Concussion,Arm,NC,4,0,962,Doctor Visit,No,Medical Only
+WC0163,56,F,Retail,Burn,Leg,OH,7,0,1054,Emergency,No,Medical Only
+WC0164,66,F,Manufacturing,Laceration,Head,NY,9,0,1159,Surgery,No,Indemnity
+WC0165,69,M,Retail,Contusion,Leg,NY,3,1,795,Emergency,No,Indemnity
+WC0166,49,M,Construction,Fracture,Neck,OH,3,0,1184,Physical Therapy,No,Indemnity
+WC0167,21,M,Hospitality,Contusion,Arm,IL,2,0,1712,Physical Therapy,No,Medical Only
+WC0168,47,M,Retail,Laceration,Knee,MI,17,0,788,Doctor Visit,No,Indemnity
+WC0169,54,F,Hospitality,Laceration,Shoulder,PA,5,1,1568,Doctor Visit,Yes,Indemnity
+WC0170,40,F,Construction,Concussion,Finger,GA,0,0,1699,Urgent Care,No,Medical Only
+WC0171,56,M,Warehouse,Burn,Leg,NC,9,0,773,Doctor Visit,No,Indemnity
+WC0172,62,M,Manufacturing,Sprain,Ankle,CA,3,1,517,Urgent Care,No,Medical Only
+WC0173,32,M,Construction,Laceration,Finger,NY,0,0,1220,Urgent Care,Yes,Indemnity
+WC0174,60,F,Construction,Amputation,Arm,OH,3,0,881,Doctor Visit,No,Medical Only
+WC0175,46,M,Office,Sprain,Finger,PA,2,0,1847,Doctor Visit,No,Medical Only
+WC0176,53,M,Healthcare,Sprain,Hand,OH,10,0,1113,Doctor Visit,No,Medical Only
+WC0177,30,F,Transportation,Fracture,Leg,GA,1,1,779,Urgent Care,No,Indemnity
+WC0178,49,F,Construction,Fracture,Finger,PA,8,1,641,Urgent Care,No,Indemnity
+WC0179,24,M,Construction,Strain,Shoulder,NY,4,0,1535,Emergency,No,Medical Only
+WC0180,68,F,Retail,Strain,Shoulder,TX,0,0,871,Emergency,No,Indemnity
+WC0181,39,F,Manufacturing,Laceration,Leg,OH,17,1,1117,Urgent Care,No,Medical Only
+WC0182,45,M,Retail,Contusion,Wrist,CA,3,1,1482,Emergency,Yes,Medical Only
+WC0183,19,M,Warehouse,Laceration,Shoulder,NY,1,0,906,Emergency,Yes,Indemnity
+WC0184,59,M,Warehouse,Concussion,Finger,FL,3,0,1081,Physical Therapy,No,Medical Only
+WC0185,62,M,Warehouse,Concussion,Eye,CA,9,0,1093,Emergency,Yes,Indemnity
+WC0186,70,F,Transportation,Laceration,Back,IL,1,2,1373,Doctor Visit,No,Medical Only
+WC0187,23,F,Manufacturing,Crush,Shoulder,MI,1,0,1336,Urgent Care,Yes,Indemnity
+WC0188,45,M,Manufacturing,Strain,Head,NY,0,2,1011,Physical Therapy,Yes,Indemnity
+WC0189,45,M,Retail,Sprain,Arm,TX,1,0,1125,Doctor Visit,No,Medical Only
+WC0190,61,M,Transportation,Sprain,Wrist,NY,7,0,951,Urgent Care,Yes,Indemnity
+WC0191,61,M,Construction,Laceration,Head,GA,3,0,508,Doctor Visit,No,Medical Only
+WC0192,37,F,Manufacturing,Strain,Finger,PA,1,0,1203,Urgent Care,Yes,Indemnity
+WC0193,47,M,Construction,Concussion,Knee,OH,0,0,1856,Doctor Visit,No,Indemnity
+WC0194,28,M,Retail,Strain,Neck,PA,2,0,746,Emergency,No,Medical Only
+WC0195,45,M,Hospitality,Crush,Knee,PA,14,0,790,Surgery,No,Indemnity
+WC0196,42,F,Transportation,Contusion,Hand,NY,2,0,751,Urgent Care,No,Indemnity
+WC0197,56,M,Construction,Strain,Head,GA,22,1,1389,Urgent Care,Yes,Indemnity
+WC0198,50,F,Warehouse,Strain,Neck,OH,3,0,1279,Doctor Visit,No,Indemnity
+WC0199,18,M,Healthcare,Laceration,Hand,OH,0,2,1036,Urgent Care,No,Medical Only
+WC0200,44,F,Construction,Burn,Neck,PA,11,0,732,Physical Therapy,No,Indemnity
+WC0201,69,F,Manufacturing,Strain,Neck,IL,3,2,1136,Doctor Visit,No,Medical Only
+WC0202,30,M,Manufacturing,Fracture,Back,MI,6,1,474,Doctor Visit,No,Medical Only
+WC0203,58,M,Construction,Strain,Ankle,GA,20,0,1157,Emergency,No,Medical Only
+WC0204,20,F,Warehouse,Sprain,Arm,IL,0,0,1448,Physical Therapy,No,Medical Only
+WC0205,56,F,Retail,Burn,Knee,NC,0,0,599,Doctor Visit,No,Medical Only
+WC0206,23,M,Hospitality,Strain,Shoulder,NC,6,0,486,Emergency,Yes,Medical Only
+WC0207,25,M,Manufacturing,Sprain,Finger,CA,1,1,1731,Emergency,No,Medical Only
+WC0208,44,F,Construction,Sprain,Wrist,PA,1,1,855,Urgent Care,Yes,Indemnity
+WC0209,26,M,Retail,Laceration,Arm,OH,0,0,1554,Surgery,No,Medical Only
+WC0210,54,M,Construction,Crush,Hand,NY,0,0,1038,Urgent Care,No,Indemnity
+WC0211,50,F,Retail,Fracture,Back,OH,7,0,1035,Doctor Visit,No,Indemnity
+WC0212,68,M,Hospitality,Amputation,Hand,OH,0,1,1275,Emergency,No,Medical Only
+WC0213,59,M,Retail,Sprain,Ankle,TX,3,1,746,Urgent Care,No,Indemnity
+WC0214,61,M,Healthcare,Concussion,Wrist,OH,4,0,1152,Doctor Visit,Yes,Indemnity
+WC0215,41,M,Construction,Concussion,Back,CA,2,0,947,Surgery,No,Indemnity
+WC0216,32,M,Construction,Laceration,Hand,IL,0,0,571,Doctor Visit,No,Indemnity
+WC0217,49,F,Construction,Burn,Ankle,NC,7,1,1234,Physical Therapy,No,Indemnity
+WC0218,49,M,Healthcare,Laceration,Finger,OH,0,1,994,Doctor Visit,No,Indemnity
+WC0219,41,M,Construction,Contusion,Finger,OH,7,1,1037,Emergency,No,Medical Only
+WC0220,58,M,Manufacturing,Fracture,Hand,TX,11,1,615,Urgent Care,No,Indemnity
+WC0221,69,M,Retail,Fracture,Arm,GA,2,0,1736,Doctor Visit,No,Medical Only
+WC0222,66,F,Manufacturing,Fracture,Wrist,NY,3,0,1450,Surgery,No,Indemnity
+WC0223,66,M,Construction,Laceration,Leg,GA,3,1,1485,Physical Therapy,No,Medical Only
+WC0224,69,M,Manufacturing,Sprain,Arm,NY,2,0,977,Emergency,No,Medical Only
+WC0225,29,F,Hospitality,Contusion,Finger,MI,10,1,408,Emergency,No,Indemnity
+WC0226,56,M,Office,Concussion,Wrist,OH,11,0,1881,Emergency,No,Medical Only
+WC0227,19,M,Retail,Laceration,Ankle,TX,2,0,1075,Physical Therapy,No,Medical Only
+WC0228,20,M,Construction,Burn,Back,FL,4,0,800,Physical Therapy,Yes,Indemnity
+WC0229,66,M,Warehouse,Laceration,Eye,PA,13,2,1266,Physical Therapy,No,Medical Only
+WC0230,54,M,Office,Strain,Head,NC,16,1,1566,Urgent Care,No,Medical Only
+WC0231,66,M,Manufacturing,Amputation,Neck,IL,3,0,1090,Doctor Visit,Yes,Indemnity
+WC0232,34,F,Hospitality,Crush,Hand,NC,3,0,1611,Doctor Visit,No,Indemnity
+WC0233,66,M,Manufacturing,Concussion,Eye,IL,1,0,1533,Urgent Care,No,Indemnity
+WC0234,19,M,Retail,Fracture,Knee,MI,15,0,669,Doctor Visit,No,Indemnity
+WC0235,19,F,Healthcare,Strain,Wrist,GA,0,2,830,Emergency,No,Medical Only
+WC0236,45,M,Construction,Strain,Head,CA,4,0,1483,Emergency,No,Medical Only
+WC0237,40,F,Warehouse,Sprain,Shoulder,OH,1,2,300,Physical Therapy,No,Indemnity
+WC0238,54,M,Office,Concussion,Ankle,FL,1,0,1040,Physical Therapy,No,Medical Only
+WC0239,49,M,Retail,Fracture,Leg,IL,2,1,527,Urgent Care,No,Indemnity
+WC0240,50,F,Construction,Contusion,Neck,PA,33,0,909,Doctor Visit,No,Indemnity
+WC0241,18,M,Construction,Sprain,Shoulder,IL,0,0,980,Urgent Care,No,Indemnity
+WC0242,36,M,Manufacturing,Laceration,Leg,CA,4,0,956,Doctor Visit,No,Medical Only
+WC0243,19,M,Office,Strain,Knee,NC,0,0,879,Physical Therapy,No,Medical Only
+WC0244,70,M,Manufacturing,Burn,Finger,TX,0,0,661,Physical Therapy,No,Indemnity
+WC0245,61,F,Retail,Laceration,Arm,NC,2,0,2016,Doctor Visit,Yes,Indemnity
+WC0246,43,M,Office,Sprain,Hand,MI,3,1,1846,Emergency,No,Medical Only
+WC0247,49,M,Construction,Strain,Back,TX,1,0,635,Urgent Care,No,Medical Only
+WC0248,23,M,Office,Fracture,Leg,NC,1,0,1732,Doctor Visit,No,Indemnity
+WC0249,49,F,Construction,Laceration,Neck,PA,0,1,940,Urgent Care,No,Medical Only
+WC0250,21,M,Warehouse,Amputation,Eye,NC,1,0,1151,Physical Therapy,No,Medical Only
+WC0251,28,F,Retail,Strain,Wrist,PA,16,0,1074,Urgent Care,Yes,Medical Only
+WC0252,34,M,Construction,Laceration,Finger,PA,14,2,836,Emergency,No,Indemnity
+WC0253,55,F,Manufacturing,Strain,Wrist,TX,2,0,1493,Urgent Care,No,Medical Only
+WC0254,41,F,Manufacturing,Strain,Neck,GA,4,1,1150,Surgery,No,Indemnity
+WC0255,22,F,Office,Crush,Wrist,NY,12,1,909,Emergency,No,Indemnity
+WC0256,69,F,Office,Burn,Leg,OH,0,0,578,Doctor Visit,No,Indemnity
+WC0257,51,M,Healthcare,Sprain,Eye,IL,8,0,742,Urgent Care,No,Medical Only
+WC0258,23,M,Construction,Sprain,Ankle,NY,14,0,443,Emergency,Yes,Indemnity
+WC0259,39,M,Construction,Sprain,Wrist,CA,0,2,1104,Doctor Visit,No,Indemnity
+WC0260,28,M,Construction,Contusion,Arm,GA,0,1,621,Doctor Visit,No,Medical Only
+WC0261,65,M,Healthcare,Fracture,Eye,NY,16,0,993,Doctor Visit,No,Indemnity
+WC0262,33,M,Hospitality,Contusion,Knee,TX,3,0,1648,Physical Therapy,No,Indemnity
+WC0263,50,M,Manufacturing,Laceration,Back,CA,0,2,1579,Urgent Care,No,Medical Only
+WC0264,26,M,Construction,Sprain,Leg,FL,1,1,1087,Emergency,No,Medical Only
+WC0265,23,F,Retail,Crush,Head,GA,2,3,1065,Physical Therapy,No,Medical Only
+WC0266,33,M,Transportation,Laceration,Shoulder,NY,5,0,1851,Urgent Care,Yes,Medical Only
+WC0267,46,F,Office,Fracture,Eye,CA,6,0,1308,Doctor Visit,No,Indemnity
+WC0268,20,F,Hospitality,Strain,Head,FL,26,0,968,Physical Therapy,No,Medical Only
+WC0269,37,F,Manufacturing,Fracture,Head,NC,1,0,529,Urgent Care,No,Medical Only
+WC0270,53,F,Construction,Strain,Head,CA,3,0,1257,Doctor Visit,No,Indemnity
+WC0271,36,F,Hospitality,Strain,Neck,TX,3,1,1431,Emergency,No,Medical Only
+WC0272,43,F,Healthcare,Laceration,Finger,NC,2,0,847,Urgent Care,No,Indemnity
+WC0273,20,F,Manufacturing,Strain,Eye,TX,0,0,1216,Emergency,No,Medical Only
+WC0274,36,M,Office,Burn,Leg,NY,18,1,954,Physical Therapy,No,Indemnity
+WC0275,37,M,Transportation,Laceration,Ankle,OH,9,0,1026,Emergency,No,Medical Only
+WC0276,49,M,Healthcare,Fracture,Head,NY,3,1,300,Doctor Visit,Yes,Indemnity
+WC0277,24,M,Office,Sprain,Finger,NC,4,0,1011,Physical Therapy,No,Medical Only
+WC0278,69,F,Manufacturing,Concussion,Arm,PA,1,0,1487,Doctor Visit,Yes,Indemnity
+WC0279,58,F,Retail,Laceration,Neck,NY,3,0,847,Doctor Visit,No,Indemnity
+WC0280,50,F,Retail,Burn,Finger,NC,5,1,1121,Doctor Visit,No,Indemnity
+WC0281,57,M,Transportation,Burn,Wrist,CA,3,0,797,Urgent Care,Yes,Indemnity
+WC0282,56,F,Transportation,Contusion,Leg,MI,23,0,1244,Doctor Visit,Yes,Medical Only
+WC0283,35,F,Transportation,Fracture,Knee,NY,4,0,1013,Doctor Visit,Yes,Indemnity
+WC0284,57,F,Construction,Laceration,Neck,CA,2,1,724,Surgery,No,Indemnity
+WC0285,18,F,Office,Strain,Hand,TX,7,0,1633,Physical Therapy,Yes,Medical Only
+WC0286,28,F,Office,Sprain,Arm,GA,0,0,1471,Physical Therapy,No,Medical Only
+WC0287,45,M,Office,Sprain,Head,OH,2,0,858,Physical Therapy,Yes,Medical Only
+WC0288,42,F,Office,Fracture,Back,TX,2,0,1299,Doctor Visit,No,Indemnity
+WC0289,67,M,Transportation,Laceration,Neck,TX,2,2,1314,Doctor Visit,No,Medical Only
+WC0290,40,M,Retail,Crush,Ankle,NC,7,1,1356,Physical Therapy,No,Medical Only
+WC0291,48,F,Retail,Fracture,Leg,PA,3,0,422,Urgent Care,Yes,Indemnity
+WC0292,47,M,Construction,Sprain,Wrist,IL,7,2,1502,Surgery,No,Indemnity
+WC0293,59,F,Manufacturing,Sprain,Back,MI,4,0,872,Urgent Care,No,Medical Only
+WC0294,52,M,Healthcare,Strain,Back,PA,2,0,956,Doctor Visit,No,Indemnity
+WC0295,24,F,Transportation,Contusion,Arm,NC,8,2,2155,Doctor Visit,No,Medical Only
+WC0296,33,M,Construction,Laceration,Finger,OH,1,0,1220,Surgery,No,Medical Only
+WC0297,43,F,Construction,Strain,Ankle,MI,1,0,945,Emergency,No,Medical Only
+WC0298,65,F,Healthcare,Contusion,Finger,MI,3,0,300,Doctor Visit,No,Indemnity
+WC0299,69,M,Construction,Crush,Wrist,NC,1,1,1655,Doctor Visit,No,Indemnity
+WC0300,66,M,Construction,Strain,Back,FL,0,0,561,Urgent Care,No,Medical Only
+WC0301,19,F,Construction,Sprain,Ankle,TX,5,1,698,Physical Therapy,Yes,Indemnity
+WC0302,18,M,Construction,Sprain,Ankle,GA,3,1,967,Doctor Visit,Yes,Indemnity
+WC0303,65,M,Construction,Fracture,Shoulder,FL,2,1,1666,Doctor Visit,Yes,Indemnity
+WC0304,29,M,Manufacturing,Sprain,Leg,NC,17,2,1409,Urgent Care,No,Medical Only
+WC0305,22,M,Manufacturing,Concussion,Back,FL,4,0,1036,Doctor Visit,No,Medical Only
+WC0306,54,F,Hospitality,Laceration,Back,GA,9,0,1223,Doctor Visit,No,Medical Only
+WC0307,49,F,Retail,Sprain,Ankle,NC,0,1,859,Urgent Care,Yes,Medical Only
+WC0308,26,M,Office,Strain,Finger,NC,4,0,1155,Emergency,No,Medical Only
+WC0309,58,M,Construction,Burn,Back,MI,10,1,1129,Surgery,No,Indemnity
+WC0310,52,F,Construction,Fracture,Ankle,FL,4,2,1487,Doctor Visit,No,Indemnity
+WC0311,36,M,Office,Laceration,Back,CA,6,0,1486,Doctor Visit,No,Indemnity
+WC0312,65,M,Construction,Laceration,Ankle,NY,2,0,1297,Urgent Care,No,Medical Only
+WC0313,33,F,Retail,Strain,Shoulder,NC,0,0,955,Urgent Care,No,Medical Only
+WC0314,20,F,Healthcare,Fracture,Leg,FL,3,0,1396,Urgent Care,No,Indemnity
+WC0315,37,F,Healthcare,Sprain,Ankle,IL,2,0,1063,Urgent Care,No,Medical Only
+WC0316,41,F,Construction,Burn,Eye,OH,10,0,667,Doctor Visit,No,Medical Only
+WC0317,50,M,Manufacturing,Sprain,Back,IL,1,0,938,Doctor Visit,No,Indemnity
+WC0318,41,F,Healthcare,Contusion,Wrist,FL,17,0,1133,Doctor Visit,No,Medical Only
+WC0319,69,M,Construction,Laceration,Leg,TX,15,0,1464,Emergency,No,Indemnity
+WC0320,28,M,Office,Laceration,Shoulder,TX,1,0,1026,Doctor Visit,Yes,Indemnity
+WC0321,66,M,Office,Concussion,Head,FL,2,1,616,Emergency,No,Medical Only
+WC0322,25,M,Warehouse,Contusion,Ankle,MI,11,0,1122,Emergency,No,Medical Only
+WC0323,53,F,Construction,Fracture,Wrist,MI,16,0,1145,Physical Therapy,No,Medical Only
+WC0324,55,M,Transportation,Burn,Ankle,NC,2,2,1174,Doctor Visit,No,Indemnity
+WC0325,57,M,Retail,Strain,Finger,GA,1,0,1467,Doctor Visit,No,Medical Only
+WC0326,37,M,Manufacturing,Strain,Back,NY,3,0,1507,Urgent Care,No,Medical Only
+WC0327,52,M,Construction,Sprain,Neck,NC,5,0,862,Physical Therapy,No,Indemnity
+WC0328,65,F,Office,Concussion,Arm,IL,1,0,853,Doctor Visit,No,Medical Only
+WC0329,42,M,Construction,Laceration,Knee,NY,6,0,683,Physical Therapy,No,Medical Only
+WC0330,52,F,Manufacturing,Sprain,Finger,IL,0,1,1379,Urgent Care,No,Medical Only
+WC0331,42,M,Construction,Sprain,Wrist,MI,0,0,1679,Surgery,No,Indemnity
+WC0332,46,M,Transportation,Fracture,Finger,FL,2,0,973,Physical Therapy,Yes,Indemnity
+WC0333,35,F,Office,Strain,Hand,GA,2,0,1003,Physical Therapy,No,Indemnity
+WC0334,63,M,Office,Fracture,Ankle,IL,1,0,1686,Emergency,No,Indemnity
+WC0335,35,F,Manufacturing,Fracture,Ankle,MI,3,0,1302,Urgent Care,No,Indemnity
+WC0336,19,M,Construction,Crush,Eye,GA,1,1,1274,Urgent Care,No,Indemnity
+WC0337,52,M,Healthcare,Sprain,Knee,NC,1,2,623,Urgent Care,No,Medical Only
+WC0338,33,F,Retail,Fracture,Knee,FL,1,0,1371,Physical Therapy,Yes,Indemnity
+WC0339,58,M,Construction,Fracture,Hand,OH,18,0,728,Emergency,No,Medical Only
+WC0340,53,M,Office,Fracture,Back,TX,2,3,646,Emergency,No,Indemnity
+WC0341,50,F,Warehouse,Sprain,Arm,PA,2,1,961,Urgent Care,Yes,Medical Only
+WC0342,21,M,Office,Contusion,Neck,GA,4,0,865,Emergency,Yes,Indemnity
+WC0343,50,F,Office,Sprain,Head,OH,20,0,1011,Emergency,No,Medical Only
+WC0344,31,M,Warehouse,Fracture,Neck,OH,1,0,523,Physical Therapy,No,Medical Only
+WC0345,38,F,Construction,Strain,Shoulder,GA,5,1,1483,Doctor Visit,No,Medical Only
+WC0346,65,F,Retail,Contusion,Eye,OH,6,0,1551,Emergency,No,Indemnity
+WC0347,37,F,Warehouse,Laceration,Head,IL,4,0,321,Urgent Care,No,Medical Only
+WC0348,25,F,Construction,Burn,Shoulder,OH,0,2,1491,Urgent Care,No,Medical Only
+WC0349,24,M,Office,Sprain,Back,MI,5,0,775,Emergency,No,Medical Only
+WC0350,20,F,Healthcare,Laceration,Shoulder,NY,0,0,1442,Doctor Visit,No,Medical Only
+WC0351,34,M,Healthcare,Burn,Shoulder,IL,4,1,1072,Doctor Visit,No,Indemnity
+WC0352,50,M,Office,Laceration,Hand,OH,6,0,1111,Doctor Visit,No,Medical Only
+WC0353,65,M,Hospitality,Amputation,Hand,NC,1,0,1025,Doctor Visit,No,Indemnity
+WC0354,29,M,Transportation,Fracture,Shoulder,TX,9,0,1584,Emergency,No,Indemnity
+WC0355,68,M,Construction,Strain,Finger,FL,0,1,604,Surgery,Yes,Indemnity
+WC0356,39,F,Hospitality,Fracture,Head,OH,9,0,1343,Physical Therapy,Yes,Indemnity
+WC0357,39,F,Construction,Strain,Leg,CA,3,0,1540,Physical Therapy,No,Medical Only
+WC0358,63,F,Manufacturing,Contusion,Leg,TX,1,0,1386,Emergency,No,Indemnity
+WC0359,47,M,Retail,Strain,Back,NC,0,1,2029,Physical Therapy,Yes,Indemnity
+WC0360,55,F,Retail,Fracture,Neck,MI,15,2,888,Physical Therapy,No,Indemnity
+WC0361,55,M,Manufacturing,Burn,Eye,OH,0,0,1482,Physical Therapy,No,Indemnity
+WC0362,62,M,Warehouse,Burn,Knee,MI,1,0,1057,Emergency,No,Indemnity
+WC0363,68,M,Office,Strain,Back,OH,2,1,1593,Doctor Visit,No,Medical Only
+WC0364,25,M,Healthcare,Burn,Shoulder,PA,4,0,1096,Surgery,No,Indemnity
+WC0365,44,F,Construction,Burn,Hand,NY,3,0,944,Doctor Visit,No,Indemnity
+WC0366,44,M,Hospitality,Laceration,Ankle,MI,0,1,1622,Doctor Visit,No,Medical Only
+WC0367,51,M,Hospitality,Sprain,Finger,NY,1,0,903,Physical Therapy,No,Indemnity
+WC0368,38,M,Transportation,Laceration,Wrist,TX,1,0,534,Urgent Care,Yes,Indemnity
+WC0369,47,M,Construction,Fracture,Hand,PA,1,0,893,Doctor Visit,No,Indemnity
+WC0370,50,M,Construction,Concussion,Leg,FL,2,1,1347,Doctor Visit,No,Medical Only
+WC0371,45,F,Construction,Strain,Eye,IL,6,1,1656,Physical Therapy,Yes,Medical Only
+WC0372,64,M,Construction,Concussion,Head,NY,1,0,1144,Emergency,No,Medical Only
+WC0373,50,M,Manufacturing,Sprain,Hand,PA,2,1,1627,Doctor Visit,No,Medical Only
+WC0374,22,M,Hospitality,Crush,Finger,NY,2,0,556,Doctor Visit,Yes,Indemnity
+WC0375,65,F,Retail,Strain,Head,GA,18,1,922,Physical Therapy,Yes,Indemnity
+WC0376,36,F,Construction,Contusion,Knee,NC,15,1,984,Doctor Visit,No,Indemnity
+WC0377,21,F,Manufacturing,Contusion,Shoulder,FL,8,1,1054,Physical Therapy,No,Indemnity
+WC0378,52,F,Construction,Sprain,Ankle,NC,1,0,1133,Physical Therapy,No,Medical Only
+WC0379,66,M,Construction,Strain,Leg,OH,0,0,1376,Emergency,Yes,Indemnity
+WC0380,34,M,Manufacturing,Burn,Leg,NY,1,1,922,Urgent Care,No,Indemnity
+WC0381,61,F,Manufacturing,Fracture,Eye,OH,1,0,1155,Emergency,No,Medical Only
+WC0382,45,F,Transportation,Sprain,Arm,CA,3,1,1081,Urgent Care,No,Medical Only
+WC0383,47,F,Warehouse,Concussion,Neck,NY,7,0,729,Doctor Visit,No,Medical Only
+WC0384,46,F,Manufacturing,Crush,Knee,PA,9,2,1054,Physical Therapy,No,Indemnity
+WC0385,63,F,Manufacturing,Concussion,Leg,FL,9,1,1042,Physical Therapy,No,Medical Only
+WC0386,70,F,Transportation,Contusion,Neck,OH,2,1,1033,Emergency,Yes,Indemnity
+WC0387,23,F,Manufacturing,Sprain,Leg,NY,5,0,1112,Emergency,No,Indemnity
+WC0388,52,F,Construction,Sprain,Head,CA,1,0,1130,Doctor Visit,No,Medical Only
+WC0389,58,F,Hospitality,Sprain,Shoulder,NC,0,0,927,Doctor Visit,No,Medical Only
+WC0390,54,F,Construction,Fracture,Neck,PA,6,0,1609,Urgent Care,No,Medical Only
+WC0391,41,M,Healthcare,Laceration,Finger,GA,0,0,632,Physical Therapy,Yes,Indemnity
+WC0392,46,F,Retail,Sprain,Arm,NY,2,0,811,Physical Therapy,No,Medical Only
+WC0393,66,M,Manufacturing,Laceration,Shoulder,GA,1,0,2211,Urgent Care,No,Medical Only
+WC0394,63,M,Manufacturing,Concussion,Finger,TX,5,0,684,Physical Therapy,No,Medical Only
+WC0395,70,F,Transportation,Laceration,Ankle,FL,7,0,558,Urgent Care,Yes,Indemnity
+WC0396,48,M,Construction,Crush,Knee,NY,1,0,1393,Doctor Visit,No,Indemnity
+WC0397,52,M,Construction,Contusion,Knee,MI,8,2,300,Doctor Visit,No,Medical Only
+WC0398,50,M,Office,Sprain,Wrist,CA,1,0,1005,Emergency,No,Medical Only
+WC0399,69,M,Retail,Laceration,Wrist,OH,2,1,1958,Physical Therapy,No,Indemnity
+WC0400,38,F,Construction,Fracture,Neck,MI,6,0,482,Doctor Visit,No,Indemnity
+WC0401,49,M,Hospitality,Sprain,Head,TX,5,0,307,Doctor Visit,No,Indemnity
+WC0402,40,M,Manufacturing,Contusion,Knee,FL,21,1,500,Urgent Care,No,Indemnity
+WC0403,50,M,Transportation,Fracture,Eye,NC,1,0,1459,Emergency,No,Indemnity
+WC0404,20,F,Transportation,Sprain,Neck,PA,5,0,1549,Emergency,No,Medical Only
+WC0405,35,F,Healthcare,Laceration,Wrist,GA,4,1,894,Doctor Visit,No,Medical Only
+WC0406,42,M,Retail,Concussion,Ankle,TX,12,0,1373,Doctor Visit,No,Indemnity
+WC0407,59,M,Warehouse,Strain,Leg,OH,0,0,1656,Urgent Care,No,Indemnity
+WC0408,48,M,Construction,Strain,Finger,PA,6,0,1814,Doctor Visit,No,Medical Only
+WC0409,20,F,Office,Fracture,Head,NC,4,1,1001,Doctor Visit,No,Indemnity
+WC0410,57,F,Construction,Strain,Hand,OH,1,1,300,Doctor Visit,No,Medical Only
+WC0411,63,M,Manufacturing,Strain,Neck,CA,3,1,771,Doctor Visit,No,Indemnity
+WC0412,41,M,Manufacturing,Contusion,Ankle,GA,2,0,929,Physical Therapy,No,Medical Only
+WC0413,67,M,Warehouse,Concussion,Finger,MI,4,0,996,Doctor Visit,Yes,Indemnity
+WC0414,49,F,Warehouse,Sprain,Knee,NY,10,0,1024,Doctor Visit,No,Medical Only
+WC0415,64,M,Construction,Concussion,Leg,TX,4,0,1547,Emergency,No,Indemnity
+WC0416,39,M,Construction,Amputation,Finger,NY,4,1,1609,Urgent Care,Yes,Indemnity
+WC0417,40,M,Office,Fracture,Arm,PA,3,1,1031,Emergency,No,Indemnity
+WC0418,19,M,Manufacturing,Laceration,Wrist,NY,0,0,1539,Doctor Visit,No,Medical Only
+WC0419,44,F,Construction,Concussion,Finger,MI,1,1,1243,Emergency,Yes,Medical Only
+WC0420,59,M,Office,Fracture,Hand,IL,3,0,1125,Urgent Care,No,Medical Only
+WC0421,19,F,Retail,Burn,Ankle,PA,1,1,1462,Physical Therapy,No,Indemnity
+WC0422,43,F,Warehouse,Concussion,Leg,GA,1,0,1128,Urgent Care,Yes,Medical Only
+WC0423,34,M,Construction,Burn,Eye,OH,3,1,1923,Emergency,No,Indemnity
+WC0424,57,M,Manufacturing,Sprain,Shoulder,GA,1,0,524,Emergency,No,Indemnity
+WC0425,50,F,Retail,Contusion,Finger,NY,1,0,893,Physical Therapy,No,Medical Only
+WC0426,26,M,Transportation,Sprain,Eye,FL,3,2,1049,Emergency,Yes,Indemnity
+WC0427,60,M,Retail,Burn,Eye,PA,0,1,1275,Doctor Visit,No,Indemnity
+WC0428,65,F,Healthcare,Fracture,Back,OH,13,0,1607,Doctor Visit,No,Indemnity
+WC0429,56,M,Construction,Contusion,Hand,NC,10,0,1090,Doctor Visit,No,Medical Only
+WC0430,46,M,Transportation,Burn,Hand,CA,6,1,531,Doctor Visit,No,Indemnity
+WC0431,59,M,Manufacturing,Strain,Back,GA,0,1,1437,Physical Therapy,No,Medical Only
+WC0432,43,F,Construction,Contusion,Arm,GA,7,0,1401,Emergency,Yes,Medical Only
+WC0433,52,M,Healthcare,Burn,Shoulder,PA,8,0,323,Urgent Care,No,Indemnity
+WC0434,67,M,Construction,Contusion,Wrist,FL,7,0,1098,Urgent Care,No,Indemnity
+WC0435,42,M,Construction,Fracture,Ankle,NY,0,0,463,Emergency,No,Medical Only
+WC0436,41,M,Hospitality,Contusion,Leg,NY,5,1,834,Urgent Care,No,Medical Only
+WC0437,30,M,Retail,Sprain,Ankle,PA,8,1,738,Urgent Care,No,Indemnity
+WC0438,24,M,Office,Concussion,Shoulder,GA,4,0,1423,Doctor Visit,No,Indemnity
+WC0439,53,M,Manufacturing,Fracture,Ankle,OH,5,0,1146,Doctor Visit,No,Indemnity
+WC0440,62,M,Transportation,Laceration,Back,CA,3,0,585,Urgent Care,Yes,Indemnity
+WC0441,37,M,Construction,Contusion,Hand,PA,3,0,1452,Doctor Visit,No,Indemnity
+WC0442,18,M,Manufacturing,Laceration,Ankle,OH,0,2,526,Urgent Care,No,Medical Only
+WC0443,25,M,Warehouse,Fracture,Neck,OH,5,0,1232,Urgent Care,No,Indemnity
+WC0444,63,M,Transportation,Burn,Eye,NC,0,1,774,Doctor Visit,No,Indemnity
+WC0445,33,F,Retail,Contusion,Eye,MI,2,0,953,Emergency,No,Medical Only
+WC0446,31,M,Manufacturing,Strain,Finger,IL,1,0,1301,Emergency,No,Medical Only
+WC0447,29,M,Hospitality,Laceration,Shoulder,CA,3,1,1308,Urgent Care,No,Indemnity
+WC0448,68,M,Retail,Burn,Arm,TX,0,0,1634,Physical Therapy,No,Indemnity
+WC0449,40,F,Office,Laceration,Head,FL,5,1,1067,Doctor Visit,No,Medical Only
+WC0450,32,F,Office,Contusion,Head,IL,7,0,1222,Emergency,No,Indemnity
+WC0451,45,M,Construction,Contusion,Neck,NC,0,0,924,Physical Therapy,Yes,Medical Only
+WC0452,51,M,Construction,Burn,Back,CA,0,1,1172,Doctor Visit,Yes,Indemnity
+WC0453,19,F,Healthcare,Sprain,Knee,NY,0,2,1275,Doctor Visit,No,Medical Only
+WC0454,49,M,Construction,Fracture,Back,IL,10,1,1060,Physical Therapy,Yes,Indemnity
+WC0455,40,M,Manufacturing,Sprain,Eye,NY,3,0,378,Urgent Care,No,Medical Only
+WC0456,39,M,Warehouse,Fracture,Arm,FL,3,0,1232,Emergency,Yes,Indemnity
+WC0457,68,M,Retail,Laceration,Arm,NY,0,0,1245,Doctor Visit,No,Medical Only
+WC0458,42,F,Office,Contusion,Neck,FL,5,0,827,Doctor Visit,Yes,Indemnity
+WC0459,39,F,Retail,Sprain,Finger,CA,10,0,586,Doctor Visit,No,Medical Only
+WC0460,39,M,Retail,Concussion,Shoulder,GA,8,0,1690,Doctor Visit,No,Medical Only
+WC0461,66,M,Construction,Fracture,Wrist,FL,4,1,1296,Physical Therapy,No,Indemnity
+WC0462,69,F,Manufacturing,Strain,Hand,OH,0,1,1008,Physical Therapy,No,Indemnity
+WC0463,59,F,Manufacturing,Contusion,Neck,TX,0,0,645,Physical Therapy,No,Medical Only
+WC0464,23,F,Manufacturing,Laceration,Arm,TX,0,0,771,Physical Therapy,No,Indemnity
+WC0465,32,F,Transportation,Fracture,Head,PA,1,0,1621,Physical Therapy,Yes,Indemnity
+WC0466,60,F,Manufacturing,Contusion,Knee,TX,0,0,1155,Emergency,No,Indemnity
+WC0467,54,F,Retail,Laceration,Leg,PA,1,3,879,Urgent Care,No,Medical Only
+WC0468,50,M,Manufacturing,Concussion,Arm,TX,2,1,1303,Doctor Visit,No,Indemnity
+WC0469,25,M,Construction,Burn,Finger,FL,14,0,774,Physical Therapy,Yes,Indemnity
+WC0470,70,F,Manufacturing,Concussion,Finger,OH,4,1,1700,Doctor Visit,No,Indemnity
+WC0471,61,M,Construction,Sprain,Arm,GA,9,0,1641,Doctor Visit,No,Indemnity
+WC0472,61,F,Construction,Strain,Finger,NY,6,0,913,Emergency,No,Indemnity
+WC0473,22,M,Construction,Contusion,Neck,NC,0,0,848,Urgent Care,No,Medical Only
+WC0474,56,M,Manufacturing,Strain,Arm,TX,6,1,300,Doctor Visit,No,Indemnity
+WC0475,21,M,Office,Sprain,Arm,GA,1,1,507,Emergency,No,Medical Only
+WC0476,23,M,Manufacturing,Contusion,Shoulder,GA,5,0,564,Urgent Care,No,Indemnity
+WC0477,62,F,Manufacturing,Laceration,Hand,FL,2,0,1154,Urgent Care,No,Indemnity
+WC0478,49,F,Healthcare,Strain,Knee,CA,30,0,969,Urgent Care,No,Medical Only
+WC0479,69,F,Construction,Sprain,Finger,CA,1,0,561,Doctor Visit,No,Medical Only
+WC0480,47,F,Hospitality,Crush,Shoulder,TX,1,2,987,Urgent Care,Yes,Medical Only
+WC0481,64,M,Retail,Fracture,Eye,NC,13,2,1302,Doctor Visit,No,Medical Only
+WC0482,52,M,Manufacturing,Strain,Eye,TX,0,1,1311,Emergency,No,Medical Only
+WC0483,57,M,Retail,Crush,Wrist,TX,5,0,340,Physical Therapy,No,Indemnity
+WC0484,69,M,Construction,Strain,Wrist,PA,6,0,1048,Urgent Care,No,Medical Only
+WC0485,33,M,Healthcare,Burn,Ankle,OH,9,0,546,Doctor Visit,No,Indemnity
+WC0486,30,M,Manufacturing,Laceration,Neck,OH,18,0,1460,Doctor Visit,Yes,Medical Only
+WC0487,67,M,Hospitality,Concussion,Neck,NC,18,1,1413,Emergency,No,Medical Only
+WC0488,59,F,Construction,Sprain,Back,PA,0,0,740,Physical Therapy,No,Medical Only
+WC0489,47,F,Retail,Burn,Knee,GA,8,0,793,Doctor Visit,No,Indemnity
+WC0490,36,M,Healthcare,Contusion,Head,PA,5,0,915,Urgent Care,Yes,Indemnity
+WC0491,34,F,Construction,Strain,Arm,TX,5,0,300,Emergency,Yes,Medical Only
+WC0492,36,F,Manufacturing,Sprain,Finger,CA,0,0,1234,Physical Therapy,No,Medical Only
+WC0493,45,M,Office,Contusion,Knee,IL,5,0,990,Physical Therapy,No,Medical Only
+WC0494,43,F,Transportation,Strain,Ankle,NC,20,0,1488,Emergency,No,Indemnity
+WC0495,54,F,Manufacturing,Fracture,Eye,GA,12,1,660,Urgent Care,No,Indemnity
+WC0496,43,M,Transportation,Amputation,Eye,FL,2,0,852,Physical Therapy,No,Indemnity
+WC0497,70,M,Warehouse,Fracture,Back,IL,0,0,497,Doctor Visit,No,Indemnity
+WC0498,40,M,Hospitality,Laceration,Shoulder,IL,2,0,698,Physical Therapy,No,Indemnity
+WC0499,26,M,Construction,Fracture,Knee,PA,8,1,627,Urgent Care,Yes,Indemnity
+WC0500,29,M,Office,Fracture,Shoulder,NY,6,0,1498,Doctor Visit,No,Indemnity
+WC0501,70,F,Manufacturing,Amputation,Wrist,IL,3,1,820,Urgent Care,Yes,Indemnity
+WC0502,18,M,Warehouse,Laceration,Eye,TX,0,0,1149,Emergency,No,Medical Only
+WC0503,18,M,Retail,Laceration,Finger,MI,2,0,947,Doctor Visit,No,Medical Only
+WC0504,64,F,Construction,Sprain,Ankle,CA,3,2,592,Surgery,No,Indemnity
+WC0505,51,F,Office,Contusion,Arm,CA,13,0,1032,Urgent Care,No,Medical Only
+WC0506,49,M,Manufacturing,Contusion,Head,MI,5,0,1339,Doctor Visit,No,Medical Only
+WC0507,65,M,Warehouse,Laceration,Eye,OH,1,2,616,Doctor Visit,Yes,Indemnity
+WC0508,42,M,Warehouse,Sprain,Finger,TX,3,1,1423,Doctor Visit,No,Indemnity
+WC0509,57,F,Healthcare,Crush,Head,FL,0,0,760,Physical Therapy,Yes,Indemnity
+WC0510,62,M,Construction,Laceration,Head,IL,17,1,906,Physical Therapy,No,Medical Only
+WC0511,70,M,Office,Laceration,Hand,OH,2,1,1312,Emergency,No,Medical Only
+WC0512,18,F,Construction,Sprain,Neck,TX,3,0,834,Surgery,No,Medical Only
+WC0513,33,M,Construction,Strain,Ankle,PA,2,2,1115,Physical Therapy,No,Medical Only
+WC0514,56,F,Transportation,Laceration,Knee,CA,5,0,974,Physical Therapy,No,Indemnity
+WC0515,22,F,Construction,Burn,Finger,OH,5,1,1151,Doctor Visit,No,Indemnity
+WC0516,39,M,Manufacturing,Sprain,Eye,NC,6,2,300,Physical Therapy,No,Medical Only
+WC0517,46,F,Warehouse,Concussion,Eye,IL,1,0,368,Emergency,No,Medical Only
+WC0518,20,M,Manufacturing,Sprain,Eye,IL,1,0,1346,Urgent Care,No,Indemnity
+WC0519,29,F,Manufacturing,Strain,Leg,FL,0,1,1514,Physical Therapy,Yes,Indemnity
+WC0520,43,M,Hospitality,Laceration,Neck,NY,5,0,735,Emergency,No,Medical Only
+WC0521,33,F,Construction,Sprain,Neck,NC,0,0,1002,Emergency,No,Medical Only
+WC0522,68,M,Office,Strain,Leg,IL,4,0,1217,Physical Therapy,Yes,Indemnity
+WC0523,54,F,Warehouse,Sprain,Head,GA,10,0,1377,Physical Therapy,No,Indemnity
+WC0524,39,F,Hospitality,Crush,Head,NC,11,0,300,Emergency,No,Medical Only
+WC0525,46,M,Healthcare,Amputation,Eye,IL,2,3,745,Physical Therapy,Yes,Indemnity
+WC0526,31,F,Manufacturing,Crush,Back,MI,3,0,966,Doctor Visit,No,Indemnity
+WC0527,45,M,Manufacturing,Fracture,Back,NC,0,1,1381,Doctor Visit,No,Indemnity
+WC0528,22,M,Transportation,Strain,Leg,TX,5,1,2099,Physical Therapy,No,Medical Only
+WC0529,64,M,Hospitality,Laceration,Hand,NC,8,0,1008,Urgent Care,No,Medical Only
+WC0530,66,M,Retail,Crush,Wrist,FL,1,2,537,Emergency,No,Indemnity
+WC0531,47,M,Construction,Contusion,Leg,PA,2,0,1260,Urgent Care,Yes,Indemnity
+WC0532,63,F,Construction,Strain,Wrist,PA,9,0,1628,Doctor Visit,No,Medical Only
+WC0533,69,M,Construction,Laceration,Finger,PA,10,0,1143,Doctor Visit,No,Medical Only
+WC0534,22,F,Office,Burn,Hand,TX,1,0,737,Physical Therapy,No,Medical Only
+WC0535,29,M,Manufacturing,Fracture,Head,OH,3,0,1483,Physical Therapy,No,Indemnity
+WC0536,33,F,Hospitality,Strain,Ankle,PA,1,1,1365,Doctor Visit,No,Medical Only
+WC0537,43,F,Office,Laceration,Head,CA,0,0,689,Physical Therapy,No,Medical Only
+WC0538,43,M,Construction,Burn,Wrist,TX,12,1,1252,Emergency,No,Indemnity
+WC0539,65,F,Healthcare,Strain,Neck,OH,8,1,1498,Emergency,No,Medical Only
+WC0540,38,M,Manufacturing,Contusion,Finger,CA,7,0,1572,Physical Therapy,No,Medical Only
+WC0541,56,F,Healthcare,Sprain,Neck,CA,0,0,1073,Emergency,No,Medical Only
+WC0542,53,M,Office,Contusion,Hand,CA,9,1,956,Emergency,No,Medical Only
+WC0543,50,F,Transportation,Laceration,Head,GA,2,1,1590,Doctor Visit,Yes,Medical Only
+WC0544,47,M,Transportation,Laceration,Wrist,FL,2,0,615,Urgent Care,No,Medical Only
+WC0545,54,M,Manufacturing,Fracture,Shoulder,FL,3,0,1275,Physical Therapy,No,Indemnity
+WC0546,40,F,Construction,Sprain,Hand,TX,0,2,551,Urgent Care,No,Indemnity
+WC0547,27,M,Office,Sprain,Hand,CA,7,0,1526,Emergency,No,Medical Only
+WC0548,22,M,Construction,Strain,Shoulder,MI,4,0,996,Urgent Care,No,Medical Only
+WC0549,53,M,Manufacturing,Fracture,Finger,NC,1,0,1607,Doctor Visit,No,Indemnity
+WC0550,51,M,Construction,Laceration,Wrist,OH,1,0,1296,Urgent Care,No,Medical Only
+WC0551,69,M,Office,Concussion,Wrist,FL,1,2,610,Doctor Visit,No,Indemnity
+WC0552,48,M,Construction,Fracture,Eye,PA,0,0,1669,Physical Therapy,Yes,Indemnity
+WC0553,27,M,Healthcare,Burn,Neck,TX,4,2,1720,Physical Therapy,Yes,Indemnity
+WC0554,36,M,Warehouse,Strain,Hand,OH,9,0,1452,Urgent Care,No,Medical Only
+WC0555,49,F,Construction,Concussion,Hand,TX,0,0,795,Doctor Visit,No,Medical Only
+WC0556,18,M,Construction,Strain,Arm,MI,0,0,977,Doctor Visit,No,Medical Only
+WC0557,22,M,Manufacturing,Strain,Ankle,GA,4,0,1158,Physical Therapy,No,Indemnity
+WC0558,62,M,Hospitality,Strain,Hand,GA,8,0,818,Surgery,No,Indemnity
+WC0559,21,M,Construction,Laceration,Knee,CA,1,1,1776,Emergency,No,Medical Only
+WC0560,33,F,Manufacturing,Strain,Ankle,GA,2,0,1157,Doctor Visit,No,Medical Only
+WC0561,41,M,Construction,Fracture,Knee,TX,4,0,300,Urgent Care,Yes,Indemnity
+WC0562,33,M,Office,Concussion,Wrist,PA,1,2,1235,Emergency,No,Medical Only
+WC0563,19,F,Manufacturing,Laceration,Ankle,CA,0,0,960,Emergency,No,Medical Only
+WC0564,66,F,Office,Burn,Hand,IL,6,1,1070,Doctor Visit,No,Indemnity
+WC0565,45,M,Hospitality,Sprain,Shoulder,OH,4,0,952,Doctor Visit,No,Indemnity
+WC0566,49,F,Construction,Strain,Neck,MI,4,0,1422,Emergency,No,Medical Only
+WC0567,44,F,Transportation,Fracture,Knee,CA,6,0,1547,Doctor Visit,Yes,Indemnity
+WC0568,37,M,Construction,Crush,Eye,TX,5,0,1213,Urgent Care,No,Indemnity
+WC0569,41,F,Hospitality,Strain,Ankle,OH,1,1,964,Doctor Visit,Yes,Medical Only
+WC0570,29,F,Healthcare,Sprain,Hand,PA,2,0,1083,Urgent Care,Yes,Indemnity
+WC0571,67,M,Hospitality,Strain,Ankle,NY,0,1,1107,Emergency,No,Medical Only
+WC0572,52,M,Construction,Strain,Hand,MI,0,0,779,Urgent Care,Yes,Indemnity
+WC0573,50,M,Construction,Contusion,Hand,TX,5,0,1331,Emergency,No,Indemnity
+WC0574,50,F,Manufacturing,Laceration,Hand,MI,9,1,1284,Doctor Visit,No,Medical Only
+WC0575,68,F,Manufacturing,Sprain,Arm,FL,16,0,1716,Emergency,No,Medical Only
+WC0576,60,F,Construction,Sprain,Neck,NY,4,1,1602,Doctor Visit,Yes,Indemnity
+WC0577,54,M,Manufacturing,Sprain,Shoulder,OH,1,1,825,Emergency,No,Indemnity
+WC0578,29,F,Construction,Amputation,Shoulder,GA,0,0,1428,Doctor Visit,No,Indemnity
+WC0579,20,M,Manufacturing,Fracture,Ankle,TX,8,0,719,Physical Therapy,No,Indemnity
+WC0580,18,M,Transportation,Strain,Ankle,MI,4,0,1378,Emergency,No,Indemnity
+WC0581,50,M,Retail,Sprain,Hand,OH,4,1,893,Doctor Visit,No,Medical Only
+WC0582,57,F,Construction,Burn,Arm,GA,7,0,690,Emergency,No,Indemnity
+WC0583,27,M,Manufacturing,Strain,Hand,PA,6,1,1212,Doctor Visit,No,Medical Only
+WC0584,60,F,Construction,Crush,Arm,PA,8,0,300,Urgent Care,Yes,Indemnity
+WC0585,61,M,Warehouse,Sprain,Hand,MI,0,2,399,Doctor Visit,No,Medical Only
+WC0586,46,M,Construction,Laceration,Knee,CA,6,0,1029,Doctor Visit,No,Medical Only
+WC0587,30,M,Office,Laceration,Knee,FL,9,0,1132,Physical Therapy,Yes,Indemnity
+WC0588,29,M,Warehouse,Fracture,Wrist,CA,1,1,952,Doctor Visit,No,Indemnity
+WC0589,48,F,Transportation,Sprain,Hand,FL,5,0,468,Doctor Visit,No,Medical Only
+WC0590,63,M,Office,Laceration,Neck,TX,1,1,772,Urgent Care,No,Medical Only
+WC0591,19,F,Transportation,Laceration,Eye,IL,15,1,1256,Physical Therapy,No,Medical Only
+WC0592,68,M,Warehouse,Strain,Wrist,MI,0,0,1332,Physical Therapy,No,Medical Only
+WC0593,67,F,Healthcare,Laceration,Ankle,NC,4,0,1093,Urgent Care,No,Indemnity
+WC0594,52,M,Retail,Laceration,Finger,MI,0,1,1562,Physical Therapy,No,Medical Only
+WC0595,40,F,Healthcare,Laceration,Hand,NY,6,0,1258,Urgent Care,Yes,Indemnity
+WC0596,34,F,Retail,Strain,Head,GA,0,1,801,Physical Therapy,No,Medical Only
+WC0597,43,M,Healthcare,Crush,Knee,NY,1,1,987,Physical Therapy,Yes,Indemnity
+WC0598,25,M,Manufacturing,Burn,Finger,PA,3,0,538,Emergency,Yes,Indemnity
+WC0599,46,F,Construction,Strain,Arm,FL,12,2,1056,Doctor Visit,No,Medical Only
+WC0600,43,F,Construction,Sprain,Finger,GA,1,0,1544,Urgent Care,No,Medical Only
+WC0601,27,M,Construction,Burn,Neck,PA,0,1,1374,Urgent Care,No,Medical Only
+WC0602,43,F,Manufacturing,Sprain,Hand,GA,7,1,1660,Urgent Care,No,Medical Only
+WC0603,51,F,Construction,Laceration,Shoulder,CA,3,0,978,Doctor Visit,No,Indemnity
+WC0604,68,F,Retail,Strain,Finger,PA,12,0,1638,Emergency,No,Medical Only
+WC0605,58,F,Manufacturing,Crush,Shoulder,CA,0,0,1022,Emergency,No,Indemnity
+WC0606,24,F,Transportation,Fracture,Arm,CA,5,0,1688,Doctor Visit,No,Medical Only
+WC0607,21,M,Construction,Contusion,Wrist,GA,1,0,1091,Emergency,No,Indemnity
+WC0608,70,M,Construction,Contusion,Shoulder,OH,0,0,1382,Emergency,No,Indemnity
+WC0609,67,M,Office,Fracture,Wrist,NY,5,2,1690,Emergency,No,Indemnity
+WC0610,62,F,Healthcare,Sprain,Knee,PA,4,0,1022,Urgent Care,No,Indemnity
+WC0611,28,F,Construction,Sprain,Eye,NC,7,0,1187,Doctor Visit,No,Medical Only
+WC0612,46,M,Hospitality,Sprain,Hand,OH,1,0,1615,Emergency,No,Medical Only
+WC0613,53,F,Hospitality,Sprain,Finger,NY,2,3,1046,Surgery,No,Medical Only
+WC0614,42,F,Manufacturing,Sprain,Knee,PA,2,0,571,Doctor Visit,No,Indemnity
+WC0615,38,M,Manufacturing,Sprain,Knee,FL,20,0,1957,Urgent Care,No,Indemnity
+WC0616,53,M,Warehouse,Strain,Head,NY,1,0,912,Urgent Care,No,Medical Only
+WC0617,27,M,Healthcare,Burn,Leg,NC,1,0,1163,Urgent Care,No,Indemnity
+WC0618,54,M,Retail,Concussion,Back,MI,2,1,1562,Doctor Visit,No,Medical Only
+WC0619,26,M,Transportation,Laceration,Neck,TX,4,0,856,Emergency,No,Indemnity
+WC0620,41,M,Manufacturing,Strain,Wrist,CA,1,0,696,Emergency,No,Medical Only
+WC0621,52,M,Manufacturing,Crush,Eye,TX,12,1,1201,Physical Therapy,No,Medical Only
+WC0622,66,M,Manufacturing,Contusion,Leg,OH,1,2,382,Urgent Care,No,Indemnity
+WC0623,52,M,Transportation,Laceration,Back,MI,11,1,984,Urgent Care,No,Indemnity
+WC0624,65,M,Healthcare,Strain,Eye,CA,0,0,1198,Physical Therapy,No,Medical Only
+WC0625,53,F,Healthcare,Sprain,Neck,PA,5,2,992,Doctor Visit,Yes,Medical Only
+WC0626,35,M,Manufacturing,Sprain,Wrist,OH,11,0,482,Urgent Care,No,Medical Only
+WC0627,66,F,Construction,Burn,Hand,NC,0,0,1737,Doctor Visit,No,Indemnity
+WC0628,56,F,Retail,Burn,Neck,GA,17,0,1141,Emergency,No,Indemnity
+WC0629,49,M,Office,Fracture,Finger,PA,3,0,1672,Doctor Visit,No,Medical Only
+WC0630,41,M,Retail,Concussion,Knee,NY,14,0,995,Doctor Visit,No,Indemnity
+WC0631,40,M,Construction,Contusion,Head,GA,5,0,747,Physical Therapy,Yes,Indemnity
+WC0632,49,M,Hospitality,Laceration,Back,OH,1,1,1207,Surgery,No,Indemnity
+WC0633,54,F,Construction,Concussion,Back,NY,1,0,1013,Physical Therapy,No,Indemnity
+WC0634,29,M,Warehouse,Laceration,Eye,NC,1,0,628,Physical Therapy,No,Medical Only
+WC0635,66,M,Construction,Concussion,Head,TX,0,1,1687,Doctor Visit,No,Indemnity
+WC0636,30,M,Office,Burn,Back,NY,0,0,851,Urgent Care,No,Medical Only
+WC0637,40,M,Construction,Fracture,Head,TX,0,0,363,Doctor Visit,No,Indemnity
+WC0638,42,F,Hospitality,Strain,Wrist,CA,2,1,1631,Doctor Visit,No,Medical Only
+WC0639,52,M,Retail,Contusion,Finger,FL,7,3,898,Physical Therapy,No,Medical Only
+WC0640,58,M,Construction,Strain,Neck,IL,0,0,856,Emergency,Yes,Indemnity
+WC0641,47,M,Manufacturing,Concussion,Knee,PA,0,0,393,Physical Therapy,No,Medical Only
+WC0642,34,F,Construction,Strain,Finger,IL,5,1,1796,Physical Therapy,No,Indemnity
+WC0643,66,M,Construction,Contusion,Leg,CA,1,0,584,Surgery,No,Indemnity
+WC0644,37,M,Warehouse,Crush,Hand,NY,0,1,1123,Physical Therapy,Yes,Indemnity
+WC0645,65,F,Manufacturing,Contusion,Head,CA,0,0,1465,Urgent Care,No,Indemnity
+WC0646,42,M,Transportation,Laceration,Shoulder,IL,12,0,1268,Emergency,No,Medical Only
+WC0647,39,F,Healthcare,Crush,Finger,IL,8,0,1076,Emergency,No,Medical Only
+WC0648,30,F,Office,Sprain,Eye,PA,2,1,419,Urgent Care,No,Medical Only
+WC0649,36,F,Construction,Strain,Leg,GA,5,0,776,Doctor Visit,No,Medical Only
+WC0650,66,F,Construction,Crush,Knee,MI,3,0,1175,Physical Therapy,No,Indemnity
+WC0651,53,F,Transportation,Strain,Eye,CA,5,1,785,Physical Therapy,Yes,Indemnity
+WC0652,29,F,Warehouse,Contusion,Eye,FL,5,0,1181,Doctor Visit,No,Medical Only
+WC0653,58,F,Manufacturing,Strain,Shoulder,MI,4,1,1372,Emergency,Yes,Indemnity
+WC0654,36,F,Manufacturing,Laceration,Head,CA,1,1,1485,Emergency,No,Medical Only
+WC0655,29,M,Retail,Crush,Shoulder,NC,0,1,609,Emergency,No,Medical Only
+WC0656,26,M,Warehouse,Sprain,Finger,OH,3,0,1978,Urgent Care,No,Medical Only
+WC0657,24,M,Manufacturing,Fracture,Eye,OH,11,0,1406,Doctor Visit,No,Medical Only
+WC0658,45,M,Manufacturing,Sprain,Back,IL,4,1,1099,Emergency,Yes,Indemnity
+WC0659,31,M,Hospitality,Burn,Ankle,OH,8,1,1535,Urgent Care,No,Indemnity
+WC0660,48,M,Construction,Burn,Knee,TX,23,0,2046,Emergency,Yes,Indemnity
+WC0661,69,M,Construction,Strain,Back,FL,0,0,524,Doctor Visit,No,Indemnity
+WC0662,36,F,Healthcare,Laceration,Knee,OH,5,1,1009,Doctor Visit,Yes,Indemnity
+WC0663,64,F,Hospitality,Laceration,Head,NY,5,3,300,Doctor Visit,No,Indemnity
+WC0664,33,M,Construction,Fracture,Ankle,TX,19,1,1177,Urgent Care,No,Indemnity
+WC0665,70,M,Retail,Laceration,Hand,MI,21,0,1246,Surgery,No,Indemnity
+WC0666,22,F,Retail,Contusion,Ankle,TX,5,0,1084,Emergency,Yes,Medical Only
+WC0667,52,M,Retail,Fracture,Head,CA,1,0,838,Doctor Visit,Yes,Indemnity
+WC0668,29,F,Healthcare,Sprain,Arm,IL,8,0,300,Doctor Visit,Yes,Medical Only
+WC0669,42,M,Retail,Sprain,Finger,PA,0,0,1249,Doctor Visit,No,Medical Only
+WC0670,69,M,Manufacturing,Fracture,Head,PA,7,0,1682,Physical Therapy,No,Indemnity
+WC0671,38,F,Retail,Laceration,Finger,NC,12,0,863,Urgent Care,No,Medical Only
+WC0672,53,M,Healthcare,Sprain,Leg,FL,2,0,1276,Doctor Visit,No,Medical Only
+WC0673,70,F,Retail,Strain,Back,CA,4,1,472,Emergency,No,Medical Only
+WC0674,40,F,Hospitality,Strain,Leg,PA,2,0,1282,Doctor Visit,No,Indemnity
+WC0675,33,M,Construction,Burn,Arm,IL,2,0,942,Urgent Care,No,Indemnity
+WC0676,56,F,Transportation,Concussion,Ankle,MI,1,0,795,Emergency,No,Medical Only
+WC0677,62,F,Transportation,Laceration,Finger,PA,7,1,795,Doctor Visit,Yes,Indemnity
+WC0678,70,M,Manufacturing,Burn,Wrist,NY,13,1,942,Doctor Visit,No,Indemnity
+WC0679,59,F,Retail,Concussion,Ankle,TX,14,1,1252,Emergency,No,Medical Only
+WC0680,56,M,Manufacturing,Sprain,Ankle,PA,0,0,575,Doctor Visit,No,Indemnity
+WC0681,31,F,Construction,Concussion,Arm,CA,10,1,941,Doctor Visit,No,Medical Only
+WC0682,48,F,Manufacturing,Fracture,Hand,OH,6,1,1083,Emergency,No,Indemnity
+WC0683,22,M,Construction,Laceration,Knee,OH,1,0,660,Doctor Visit,No,Indemnity
+WC0684,52,F,Manufacturing,Fracture,Eye,MI,0,0,1818,Doctor Visit,No,Indemnity
+WC0685,40,F,Transportation,Strain,Eye,OH,1,0,758,Doctor Visit,No,Medical Only
+WC0686,46,F,Manufacturing,Contusion,Arm,MI,12,2,832,Urgent Care,No,Medical Only
+WC0687,60,F,Transportation,Strain,Knee,CA,5,0,708,Urgent Care,No,Medical Only
+WC0688,28,F,Retail,Laceration,Finger,FL,6,0,1819,Doctor Visit,No,Indemnity
+WC0689,35,M,Hospitality,Laceration,Arm,OH,1,1,1321,Physical Therapy,No,Medical Only
+WC0690,64,F,Healthcare,Fracture,Knee,NC,6,0,725,Doctor Visit,No,Indemnity
+WC0691,29,M,Construction,Sprain,Head,IL,0,1,1542,Emergency,No,Medical Only
+WC0692,26,M,Office,Concussion,Leg,TX,2,0,1180,Doctor Visit,No,Medical Only
+WC0693,27,F,Construction,Laceration,Arm,OH,4,1,1202,Physical Therapy,No,Indemnity
+WC0694,61,M,Retail,Strain,Head,MI,0,0,962,Emergency,Yes,Medical Only
+WC0695,34,M,Hospitality,Strain,Finger,CA,8,0,800,Surgery,No,Indemnity
+WC0696,55,M,Construction,Laceration,Arm,OH,1,0,1235,Physical Therapy,Yes,Indemnity
+WC0697,24,M,Manufacturing,Contusion,Finger,PA,5,0,881,Emergency,No,Medical Only
+WC0698,63,F,Office,Fracture,Arm,OH,2,1,1826,Physical Therapy,No,Indemnity
+WC0699,30,M,Hospitality,Fracture,Knee,MI,4,2,592,Urgent Care,No,Medical Only
+WC0700,57,F,Office,Fracture,Hand,NY,0,0,1714,Physical Therapy,Yes,Indemnity
+WC0701,59,M,Manufacturing,Contusion,Neck,NY,0,0,1055,Urgent Care,No,Indemnity
+WC0702,26,F,Office,Laceration,Head,OH,12,2,1219,Urgent Care,No,Medical Only
+WC0703,67,M,Manufacturing,Burn,Knee,TX,1,1,1433,Doctor Visit,No,Indemnity
+WC0704,44,M,Office,Burn,Back,CA,8,1,847,Physical Therapy,Yes,Indemnity
+WC0705,19,F,Warehouse,Laceration,Shoulder,NC,36,0,1445,Emergency,No,Medical Only
+WC0706,22,F,Office,Contusion,Head,NC,1,1,300,Doctor Visit,No,Medical Only
+WC0707,46,M,Hospitality,Strain,Hand,OH,1,0,812,Emergency,Yes,Medical Only
+WC0708,54,M,Construction,Fracture,Leg,OH,5,0,730,Urgent Care,No,Indemnity
+WC0709,55,M,Office,Sprain,Ankle,NY,16,0,598,Urgent Care,No,Medical Only
+WC0710,36,M,Transportation,Strain,Eye,MI,12,0,1014,Doctor Visit,No,Medical Only
+WC0711,25,F,Construction,Laceration,Knee,TX,3,1,1254,Urgent Care,No,Medical Only
+WC0712,65,M,Hospitality,Contusion,Arm,OH,7,0,1381,Emergency,No,Medical Only
+WC0713,62,M,Manufacturing,Sprain,Knee,NC,0,1,1196,Emergency,No,Indemnity
+WC0714,18,M,Healthcare,Laceration,Head,CA,18,0,833,Emergency,No,Medical Only
+WC0715,39,M,Transportation,Sprain,Wrist,FL,16,2,1247,Doctor Visit,No,Medical Only
+WC0716,69,M,Healthcare,Sprain,Head,PA,0,1,1149,Surgery,Yes,Medical Only
+WC0717,34,M,Construction,Contusion,Hand,OH,1,1,1474,Emergency,No,Indemnity
+WC0718,24,M,Healthcare,Laceration,Neck,MI,0,1,1410,Physical Therapy,No,Medical Only
+WC0719,42,M,Retail,Strain,Leg,OH,1,2,1112,Doctor Visit,No,Medical Only
+WC0720,62,F,Hospitality,Crush,Wrist,MI,8,0,741,Doctor Visit,No,Indemnity
+WC0721,21,M,Manufacturing,Burn,Finger,TX,2,0,838,Doctor Visit,No,Indemnity
+WC0722,53,F,Manufacturing,Strain,Wrist,FL,0,1,880,Physical Therapy,No,Medical Only
+WC0723,23,M,Office,Sprain,Knee,IL,2,0,973,Emergency,Yes,Medical Only
+WC0724,48,F,Manufacturing,Laceration,Leg,CA,19,2,1207,Doctor Visit,No,Medical Only
+WC0725,36,F,Healthcare,Strain,Knee,CA,4,1,1386,Doctor Visit,No,Indemnity
+WC0726,61,F,Healthcare,Laceration,Finger,MI,2,0,1079,Doctor Visit,No,Medical Only
+WC0727,56,F,Hospitality,Contusion,Head,NY,0,0,1106,Physical Therapy,Yes,Indemnity
+WC0728,44,M,Healthcare,Sprain,Ankle,MI,21,0,1157,Emergency,No,Indemnity
+WC0729,27,M,Retail,Contusion,Leg,NY,8,1,893,Doctor Visit,Yes,Medical Only
+WC0730,43,M,Construction,Crush,Ankle,GA,1,1,729,Doctor Visit,No,Indemnity
+WC0731,36,M,Construction,Crush,Hand,NC,0,1,397,Urgent Care,Yes,Indemnity
+WC0732,56,M,Construction,Strain,Hand,CA,0,1,821,Urgent Care,No,Indemnity
+WC0733,20,M,Construction,Strain,Ankle,TX,0,0,1289,Doctor Visit,No,Indemnity
+WC0734,62,F,Healthcare,Burn,Hand,MI,4,0,818,Physical Therapy,No,Indemnity
+WC0735,30,M,Office,Contusion,Leg,TX,13,0,1004,Doctor Visit,No,Indemnity
+WC0736,67,F,Retail,Fracture,Arm,FL,3,1,1286,Physical Therapy,No,Medical Only
+WC0737,45,F,Transportation,Laceration,Back,TX,9,1,1308,Urgent Care,No,Indemnity
+WC0738,37,F,Warehouse,Laceration,Hand,OH,2,0,668,Emergency,No,Medical Only
+WC0739,45,M,Transportation,Concussion,Hand,NC,6,2,1498,Emergency,No,Indemnity
+WC0740,25,M,Office,Laceration,Knee,OH,6,0,1550,Emergency,No,Indemnity
+WC0741,58,M,Retail,Burn,Ankle,PA,0,0,648,Urgent Care,No,Medical Only
+WC0742,56,M,Manufacturing,Burn,Shoulder,MI,2,0,770,Urgent Care,No,Indemnity
+WC0743,18,F,Construction,Contusion,Neck,CA,5,1,1576,Doctor Visit,No,Medical Only
+WC0744,20,M,Manufacturing,Strain,Eye,MI,0,0,1041,Doctor Visit,No,Medical Only
+WC0745,30,F,Hospitality,Sprain,Eye,NC,2,1,300,Emergency,Yes,Medical Only
+WC0746,45,M,Transportation,Burn,Wrist,IL,3,0,540,Emergency,No,Medical Only
+WC0747,66,F,Construction,Strain,Hand,IL,27,0,1000,Urgent Care,No,Indemnity
+WC0748,42,F,Retail,Laceration,Wrist,PA,3,0,634,Doctor Visit,No,Medical Only
+WC0749,50,M,Transportation,Sprain,Leg,NC,8,0,934,Emergency,No,Medical Only
+WC0750,55,M,Construction,Contusion,Shoulder,GA,2,0,1112,Emergency,No,Medical Only
+WC0751,70,M,Manufacturing,Strain,Neck,GA,7,0,1684,Physical Therapy,No,Medical Only
+WC0752,23,M,Hospitality,Fracture,Ankle,GA,4,0,983,Physical Therapy,No,Medical Only
+WC0753,61,M,Manufacturing,Strain,Head,CA,10,1,1529,Emergency,Yes,Indemnity
+WC0754,62,M,Construction,Strain,Back,CA,2,0,1671,Urgent Care,No,Indemnity
+WC0755,49,M,Retail,Laceration,Neck,GA,4,3,1673,Urgent Care,No,Medical Only
+WC0756,62,M,Hospitality,Concussion,Neck,IL,4,0,1213,Physical Therapy,Yes,Indemnity
+WC0757,64,M,Healthcare,Strain,Head,NC,2,0,314,Doctor Visit,No,Medical Only
+WC0758,38,F,Construction,Strain,Back,TX,0,0,1284,Emergency,No,Medical Only
+WC0759,33,M,Manufacturing,Strain,Arm,NC,0,1,1519,Doctor Visit,No,Medical Only
+WC0760,38,F,Retail,Sprain,Ankle,GA,0,0,1067,Urgent Care,No,Medical Only
+WC0761,28,M,Healthcare,Sprain,Head,NC,10,0,1797,Urgent Care,No,Medical Only
+WC0762,54,M,Office,Laceration,Knee,FL,1,0,1443,Urgent Care,No,Medical Only
+WC0763,53,F,Construction,Sprain,Wrist,CA,1,1,1327,Doctor Visit,No,Medical Only
+WC0764,52,M,Hospitality,Laceration,Eye,CA,6,0,1534,Urgent Care,No,Indemnity
+WC0765,36,M,Construction,Crush,Hand,IL,1,0,1233,Emergency,Yes,Indemnity
+WC0766,37,M,Manufacturing,Strain,Neck,TX,3,0,300,Urgent Care,No,Medical Only
+WC0767,35,M,Construction,Contusion,Leg,GA,0,0,900,Emergency,Yes,Indemnity
+WC0768,64,M,Manufacturing,Crush,Eye,MI,16,1,1578,Physical Therapy,No,Indemnity
+WC0769,58,M,Retail,Strain,Eye,IL,9,3,776,Emergency,No,Medical Only
+WC0770,66,F,Retail,Laceration,Back,IL,9,0,1010,Emergency,No,Medical Only
+WC0771,31,M,Construction,Sprain,Wrist,TX,2,0,682,Doctor Visit,No,Medical Only
+WC0772,32,M,Healthcare,Burn,Shoulder,OH,7,0,1813,Physical Therapy,No,Medical Only
+WC0773,48,M,Construction,Strain,Back,GA,0,3,1772,Physical Therapy,No,Indemnity
+WC0774,18,F,Office,Laceration,Head,MI,0,1,746,Doctor Visit,No,Indemnity
+WC0775,70,M,Warehouse,Contusion,Shoulder,CA,0,0,1158,Emergency,No,Indemnity
+WC0776,20,M,Manufacturing,Fracture,Ankle,TX,4,0,827,Doctor Visit,No,Indemnity
+WC0777,33,M,Retail,Strain,Neck,MI,3,0,1345,Doctor Visit,No,Medical Only
+WC0778,40,F,Manufacturing,Strain,Leg,FL,3,0,1303,Emergency,No,Indemnity
+WC0779,28,M,Construction,Strain,Eye,IL,0,0,1424,Physical Therapy,Yes,Indemnity
+WC0780,29,M,Manufacturing,Concussion,Hand,TX,2,0,1232,Emergency,No,Medical Only
+WC0781,27,M,Transportation,Strain,Shoulder,CA,6,1,2274,Surgery,No,Indemnity
+WC0782,49,F,Healthcare,Amputation,Wrist,NC,2,1,688,Physical Therapy,No,Medical Only
+WC0783,33,M,Construction,Concussion,Arm,CA,6,2,415,Doctor Visit,No,Medical Only
+WC0784,25,M,Transportation,Strain,Ankle,FL,1,0,942,Physical Therapy,No,Indemnity
+WC0785,55,F,Retail,Contusion,Arm,TX,8,0,472,Doctor Visit,Yes,Medical Only
+WC0786,29,F,Transportation,Fracture,Ankle,FL,4,0,503,Emergency,Yes,Indemnity
+WC0787,41,M,Healthcare,Laceration,Knee,GA,1,1,699,Urgent Care,No,Medical Only
+WC0788,45,F,Retail,Burn,Wrist,GA,1,0,731,Emergency,No,Indemnity
+WC0789,70,M,Construction,Sprain,Head,NC,4,3,718,Urgent Care,No,Indemnity
+WC0790,25,M,Construction,Sprain,Eye,IL,8,1,1307,Doctor Visit,No,Indemnity
+WC0791,45,M,Warehouse,Concussion,Arm,OH,2,0,897,Urgent Care,No,Indemnity
+WC0792,53,F,Construction,Crush,Leg,NY,1,0,1028,Urgent Care,No,Indemnity
+WC0793,43,M,Warehouse,Strain,Neck,MI,10,0,1457,Doctor Visit,No,Medical Only
+WC0794,25,M,Retail,Laceration,Back,FL,5,1,793,Physical Therapy,No,Medical Only
+WC0795,67,M,Construction,Fracture,Hand,MI,2,0,994,Emergency,No,Indemnity
+WC0796,45,F,Construction,Fracture,Head,NC,3,0,1246,Urgent Care,No,Indemnity
+WC0797,45,M,Construction,Sprain,Neck,MI,1,1,323,Emergency,No,Medical Only
+WC0798,54,M,Hospitality,Fracture,Eye,MI,4,1,300,Doctor Visit,No,Medical Only
+WC0799,58,M,Manufacturing,Fracture,Neck,CA,2,0,1238,Emergency,No,Indemnity
+WC0800,53,M,Manufacturing,Amputation,Ankle,TX,27,0,1296,Doctor Visit,No,Indemnity
+WC0801,44,M,Manufacturing,Strain,Leg,IL,3,0,1925,Urgent Care,No,Medical Only
+WC0802,34,F,Construction,Sprain,Eye,NY,3,0,1163,Emergency,No,Medical Only
+WC0803,26,M,Retail,Fracture,Ankle,TX,4,0,1427,Physical Therapy,No,Medical Only
+WC0804,50,M,Construction,Burn,Finger,CA,12,2,1021,Emergency,No,Indemnity
+WC0805,70,F,Transportation,Fracture,Shoulder,MI,8,0,1218,Urgent Care,No,Indemnity
+WC0806,37,M,Manufacturing,Concussion,Hand,NY,2,1,1766,Emergency,No,Medical Only
+WC0807,30,M,Manufacturing,Laceration,Shoulder,CA,6,0,300,Doctor Visit,No,Medical Only
+WC0808,45,F,Retail,Laceration,Back,CA,4,1,1265,Doctor Visit,No,Medical Only
+WC0809,65,M,Manufacturing,Laceration,Finger,CA,3,0,1954,Urgent Care,No,Medical Only
+WC0810,46,M,Warehouse,Fracture,Wrist,GA,1,0,1212,Emergency,No,Medical Only
+WC0811,30,M,Retail,Contusion,Back,NY,3,0,1760,Urgent Care,No,Indemnity
+WC0812,63,M,Construction,Strain,Back,CA,1,1,848,Doctor Visit,Yes,Indemnity
+WC0813,52,M,Healthcare,Contusion,Knee,OH,12,0,1087,Physical Therapy,No,Indemnity
+WC0814,23,M,Construction,Fracture,Hand,MI,2,0,1113,Doctor Visit,No,Indemnity
+WC0815,35,M,Construction,Burn,Ankle,NY,15,0,300,Doctor Visit,No,Indemnity
+WC0816,68,M,Warehouse,Burn,Leg,GA,3,2,632,Emergency,No,Medical Only
+WC0817,22,F,Transportation,Crush,Shoulder,FL,4,0,661,Urgent Care,No,Indemnity
+WC0818,64,F,Warehouse,Laceration,Back,FL,3,0,1428,Emergency,No,Medical Only
+WC0819,42,M,Retail,Laceration,Shoulder,IL,0,0,1448,Emergency,No,Indemnity
+WC0820,19,M,Retail,Contusion,Head,PA,2,0,1229,Emergency,No,Indemnity
+WC0821,27,F,Construction,Contusion,Shoulder,OH,0,1,1429,Doctor Visit,No,Medical Only
+WC0822,47,M,Construction,Laceration,Wrist,FL,4,0,1034,Doctor Visit,No,Medical Only
+WC0823,67,M,Transportation,Laceration,Eye,GA,2,0,1580,Physical Therapy,No,Medical Only
+WC0824,62,F,Manufacturing,Laceration,Head,PA,7,1,1103,Emergency,No,Medical Only
+WC0825,22,M,Transportation,Crush,Head,CA,1,0,1123,Doctor Visit,No,Indemnity
+WC0826,50,F,Office,Laceration,Hand,CA,0,0,993,Physical Therapy,No,Medical Only
+WC0827,18,F,Construction,Concussion,Hand,NC,2,1,1373,Doctor Visit,No,Medical Only
+WC0828,35,M,Retail,Burn,Arm,MI,13,2,931,Urgent Care,Yes,Medical Only
+WC0829,49,M,Office,Concussion,Neck,PA,6,1,1490,Urgent Care,No,Medical Only
+WC0830,64,M,Construction,Strain,Hand,MI,2,1,647,Emergency,No,Medical Only
+WC0831,66,F,Transportation,Laceration,Shoulder,GA,3,0,660,Urgent Care,No,Medical Only
+WC0832,28,F,Retail,Crush,Ankle,OH,0,0,1374,Doctor Visit,Yes,Indemnity
+WC0833,38,F,Construction,Fracture,Shoulder,PA,20,0,1064,Emergency,Yes,Indemnity
+WC0834,43,M,Healthcare,Concussion,Ankle,FL,5,1,918,Emergency,No,Medical Only
+WC0835,42,F,Warehouse,Contusion,Eye,OH,1,1,1456,Doctor Visit,No,Medical Only
+WC0836,39,F,Construction,Fracture,Eye,NC,4,1,857,Physical Therapy,Yes,Indemnity
+WC0837,44,F,Transportation,Contusion,Head,MI,0,0,1019,Doctor Visit,No,Medical Only
+WC0838,66,F,Construction,Concussion,Arm,MI,16,0,1659,Doctor Visit,No,Indemnity
+WC0839,30,F,Transportation,Fracture,Ankle,OH,0,1,1715,Urgent Care,No,Indemnity
+WC0840,50,F,Office,Burn,Head,CA,5,0,1728,Emergency,Yes,Indemnity
+WC0841,51,M,Manufacturing,Strain,Hand,MI,1,0,987,Urgent Care,Yes,Indemnity
+WC0842,58,M,Manufacturing,Strain,Wrist,NC,6,1,1592,Doctor Visit,No,Indemnity
+WC0843,52,M,Transportation,Laceration,Ankle,FL,7,0,720,Physical Therapy,No,Medical Only
+WC0844,18,F,Retail,Sprain,Eye,NY,5,0,737,Emergency,No,Medical Only
+WC0845,38,M,Office,Fracture,Shoulder,FL,4,2,300,Doctor Visit,Yes,Indemnity
+WC0846,65,F,Construction,Burn,Leg,FL,11,0,1769,Urgent Care,No,Indemnity
+WC0847,23,F,Hospitality,Laceration,Hand,MI,0,0,754,Doctor Visit,No,Indemnity
+WC0848,45,F,Office,Concussion,Leg,TX,2,0,1049,Emergency,No,Medical Only
+WC0849,34,M,Hospitality,Fracture,Finger,CA,1,0,735,Urgent Care,No,Indemnity
+WC0850,22,M,Construction,Contusion,Finger,MI,22,1,1378,Physical Therapy,No,Indemnity
+WC0851,48,M,Healthcare,Fracture,Shoulder,CA,2,1,949,Doctor Visit,No,Medical Only
+WC0852,22,F,Healthcare,Sprain,Finger,GA,6,1,578,Doctor Visit,No,Medical Only
+WC0853,55,F,Manufacturing,Laceration,Neck,TX,5,0,1276,Urgent Care,No,Indemnity
+WC0854,20,F,Retail,Laceration,Eye,MI,1,0,526,Urgent Care,Yes,Medical Only
+WC0855,70,M,Construction,Contusion,Head,IL,1,0,765,Urgent Care,No,Indemnity
+WC0856,40,F,Office,Amputation,Arm,FL,1,0,300,Physical Therapy,No,Medical Only
+WC0857,54,F,Retail,Contusion,Hand,GA,2,2,530,Surgery,No,Indemnity
+WC0858,70,M,Construction,Concussion,Leg,TX,1,0,1171,Urgent Care,Yes,Indemnity
+WC0859,54,F,Office,Crush,Shoulder,MI,0,0,314,Urgent Care,No,Indemnity
+WC0860,27,M,Retail,Contusion,Neck,NC,10,0,507,Physical Therapy,Yes,Medical Only
+WC0861,27,M,Construction,Strain,Shoulder,OH,16,0,1099,Urgent Care,No,Indemnity
+WC0862,36,F,Warehouse,Contusion,Head,OH,2,3,882,Doctor Visit,No,Medical Only
+WC0863,34,M,Warehouse,Fracture,Neck,CA,2,2,1896,Emergency,No,Indemnity
+WC0864,38,F,Retail,Strain,Eye,TX,0,0,1833,Doctor Visit,No,Medical Only
+WC0865,31,F,Construction,Fracture,Finger,FL,5,1,752,Doctor Visit,No,Medical Only
+WC0866,26,M,Office,Contusion,Finger,FL,8,0,1322,Physical Therapy,No,Indemnity
+WC0867,63,M,Retail,Strain,Eye,NY,0,0,1399,Physical Therapy,Yes,Indemnity
+WC0868,18,M,Manufacturing,Fracture,Eye,OH,0,0,861,Emergency,No,Indemnity
+WC0869,68,M,Retail,Sprain,Ankle,GA,7,0,501,Doctor Visit,Yes,Indemnity
+WC0870,62,M,Retail,Amputation,Knee,TX,4,2,1095,Physical Therapy,No,Indemnity
+WC0871,30,M,Retail,Contusion,Eye,FL,0,0,1030,Urgent Care,Yes,Indemnity
+WC0872,21,M,Manufacturing,Sprain,Shoulder,NY,4,0,925,Emergency,No,Medical Only
+WC0873,18,M,Healthcare,Contusion,Ankle,TX,1,0,1276,Emergency,No,Medical Only
+WC0874,66,M,Hospitality,Contusion,Hand,PA,2,0,799,Doctor Visit,No,Medical Only
+WC0875,57,F,Manufacturing,Burn,Ankle,FL,7,0,639,Urgent Care,No,Indemnity
+WC0876,49,F,Office,Concussion,Back,PA,8,0,1143,Doctor Visit,Yes,Indemnity
+WC0877,51,M,Hospitality,Contusion,Finger,TX,2,0,1254,Emergency,No,Medical Only
+WC0878,45,M,Retail,Laceration,Head,FL,14,0,629,Physical Therapy,No,Indemnity
+WC0879,48,F,Manufacturing,Strain,Back,PA,2,0,1471,Urgent Care,No,Medical Only
+WC0880,25,F,Healthcare,Crush,Shoulder,IL,7,0,391,Emergency,No,Indemnity
+WC0881,56,F,Healthcare,Fracture,Leg,NY,3,1,868,Doctor Visit,No,Indemnity
+WC0882,43,F,Transportation,Sprain,Leg,GA,11,1,996,Doctor Visit,Yes,Indemnity
+WC0883,51,M,Retail,Sprain,Eye,OH,11,0,845,Emergency,No,Indemnity
+WC0884,20,M,Warehouse,Contusion,Hand,NY,0,1,873,Urgent Care,Yes,Medical Only
+WC0885,67,M,Construction,Contusion,Ankle,PA,13,0,1848,Emergency,Yes,Indemnity
+WC0886,29,M,Construction,Contusion,Leg,FL,8,1,759,Doctor Visit,No,Medical Only
+WC0887,18,M,Healthcare,Concussion,Neck,IL,7,1,2076,Physical Therapy,No,Indemnity
+WC0888,61,M,Manufacturing,Strain,Eye,IL,1,0,1274,Doctor Visit,No,Medical Only
+WC0889,22,M,Construction,Fracture,Neck,OH,8,0,1136,Doctor Visit,No,Indemnity
+WC0890,47,F,Manufacturing,Sprain,Hand,IL,9,0,1290,Doctor Visit,No,Medical Only
+WC0891,47,F,Manufacturing,Laceration,Arm,NY,1,2,2111,Emergency,No,Medical Only
+WC0892,34,M,Construction,Laceration,Head,MI,15,0,702,Surgery,No,Indemnity
+WC0893,65,F,Warehouse,Contusion,Finger,IL,0,1,651,Physical Therapy,No,Indemnity
+WC0894,64,M,Construction,Crush,Ankle,OH,0,0,798,Emergency,No,Indemnity
+WC0895,40,F,Office,Sprain,Head,IL,3,0,1112,Emergency,Yes,Indemnity
+WC0896,32,M,Office,Burn,Eye,IL,4,0,409,Emergency,No,Indemnity
+WC0897,54,F,Hospitality,Strain,Shoulder,NC,5,2,1108,Emergency,No,Medical Only
+WC0898,38,F,Construction,Laceration,Wrist,NY,0,0,1777,Doctor Visit,No,Indemnity
+WC0899,31,M,Hospitality,Sprain,Wrist,PA,16,0,1160,Doctor Visit,No,Medical Only
+WC0900,19,M,Retail,Laceration,Wrist,CA,0,0,982,Physical Therapy,No,Medical Only
+WC0901,28,M,Healthcare,Fracture,Leg,MI,0,0,852,Doctor Visit,No,Indemnity
+WC0902,68,M,Healthcare,Concussion,Arm,IL,0,1,1459,Doctor Visit,No,Medical Only
+WC0903,56,M,Transportation,Fracture,Arm,GA,4,0,769,Doctor Visit,No,Indemnity
+WC0904,55,F,Manufacturing,Laceration,Ankle,IL,13,0,1838,Emergency,No,Medical Only
+WC0905,51,M,Office,Burn,Ankle,NC,5,0,1873,Urgent Care,No,Medical Only
+WC0906,55,F,Retail,Concussion,Arm,PA,8,0,1202,Doctor Visit,Yes,Indemnity
+WC0907,67,F,Transportation,Sprain,Hand,GA,0,1,1095,Emergency,Yes,Indemnity
+WC0908,51,M,Warehouse,Fracture,Ankle,MI,3,1,1512,Emergency,No,Indemnity
+WC0909,35,M,Construction,Fracture,Hand,GA,3,0,1537,Physical Therapy,No,Indemnity
+WC0910,47,M,Warehouse,Sprain,Eye,NY,3,0,777,Doctor Visit,No,Medical Only
+WC0911,32,F,Construction,Sprain,Back,OH,0,0,889,Urgent Care,No,Medical Only
+WC0912,44,M,Construction,Contusion,Neck,OH,5,0,571,Doctor Visit,No,Indemnity
+WC0913,68,F,Construction,Sprain,Finger,MI,3,0,1263,Physical Therapy,No,Indemnity
+WC0914,51,F,Manufacturing,Fracture,Eye,PA,7,1,1366,Urgent Care,No,Indemnity
+WC0915,69,M,Healthcare,Strain,Head,OH,3,0,560,Emergency,No,Indemnity
+WC0916,55,M,Construction,Laceration,Ankle,TX,0,0,917,Physical Therapy,Yes,Indemnity
+WC0917,50,F,Construction,Laceration,Arm,NC,5,0,561,Urgent Care,No,Medical Only
+WC0918,41,F,Warehouse,Sprain,Neck,MI,0,0,740,Emergency,No,Medical Only
+WC0919,32,M,Transportation,Concussion,Neck,MI,10,0,1320,Doctor Visit,No,Medical Only
+WC0920,47,M,Transportation,Sprain,Knee,CA,4,1,806,Physical Therapy,No,Indemnity
+WC0921,59,F,Hospitality,Crush,Head,CA,0,0,979,Emergency,Yes,Indemnity
+WC0922,68,M,Office,Strain,Eye,NY,16,0,449,Urgent Care,No,Medical Only
+WC0923,34,F,Construction,Fracture,Arm,NY,3,0,1174,Emergency,Yes,Indemnity
+WC0924,22,M,Manufacturing,Concussion,Finger,CA,0,1,1082,Surgery,No,Medical Only
+WC0925,46,M,Office,Sprain,Arm,OH,4,0,808,Emergency,No,Medical Only
+WC0926,21,F,Manufacturing,Fracture,Ankle,FL,1,1,1024,Doctor Visit,No,Indemnity
+WC0927,27,M,Office,Strain,Shoulder,MI,8,1,1172,Physical Therapy,Yes,Indemnity
+WC0928,34,M,Construction,Strain,Back,TX,8,0,774,Emergency,No,Indemnity
+WC0929,27,M,Manufacturing,Contusion,Hand,MI,19,1,509,Surgery,No,Indemnity
+WC0930,34,M,Retail,Sprain,Shoulder,IL,3,0,1822,Physical Therapy,No,Indemnity
+WC0931,37,F,Healthcare,Laceration,Head,PA,3,0,846,Physical Therapy,No,Medical Only
+WC0932,41,M,Healthcare,Strain,Back,NC,7,0,1061,Emergency,No,Medical Only
+WC0933,22,M,Office,Sprain,Shoulder,FL,0,0,1504,Doctor Visit,No,Indemnity
+WC0934,51,F,Construction,Sprain,Hand,TX,3,2,2511,Physical Therapy,No,Indemnity
+WC0935,23,F,Construction,Fracture,Leg,IL,3,0,602,Surgery,No,Indemnity
+WC0936,70,M,Hospitality,Sprain,Arm,NY,0,0,1279,Emergency,No,Indemnity
+WC0937,19,M,Office,Crush,Shoulder,TX,2,0,816,Physical Therapy,No,Indemnity
+WC0938,30,F,Construction,Laceration,Ankle,CA,9,0,884,Urgent Care,No,Indemnity
+WC0939,60,F,Transportation,Concussion,Finger,MI,9,0,811,Emergency,No,Indemnity
+WC0940,60,M,Construction,Laceration,Eye,TX,0,1,649,Urgent Care,No,Indemnity
+WC0941,65,M,Retail,Strain,Wrist,PA,0,0,1083,Physical Therapy,No,Medical Only
+WC0942,28,M,Construction,Sprain,Ankle,GA,1,0,510,Doctor Visit,Yes,Indemnity
+WC0943,68,F,Office,Laceration,Hand,NY,10,1,1478,Doctor Visit,No,Indemnity
+WC0944,64,F,Healthcare,Sprain,Finger,NC,0,1,1122,Surgery,No,Indemnity
+WC0945,40,F,Construction,Sprain,Ankle,NC,6,1,1268,Urgent Care,No,Medical Only
+WC0946,33,F,Hospitality,Burn,Neck,TX,0,1,913,Doctor Visit,No,Medical Only
+WC0947,48,F,Manufacturing,Concussion,Arm,GA,4,0,953,Urgent Care,No,Indemnity
+WC0948,28,M,Manufacturing,Contusion,Finger,MI,2,0,1215,Urgent Care,No,Medical Only
+WC0949,33,M,Construction,Sprain,Neck,IL,7,1,634,Doctor Visit,No,Medical Only
+WC0950,25,M,Manufacturing,Fracture,Ankle,FL,1,1,956,Physical Therapy,No,Medical Only
+WC0951,21,M,Construction,Fracture,Back,MI,5,0,756,Doctor Visit,No,Indemnity
+WC0952,57,F,Healthcare,Burn,Knee,IL,1,0,743,Physical Therapy,Yes,Indemnity
+WC0953,21,M,Transportation,Strain,Back,FL,6,0,300,Emergency,No,Medical Only
+WC0954,42,M,Retail,Concussion,Arm,GA,10,0,1635,Emergency,Yes,Indemnity
+WC0955,20,M,Construction,Fracture,Finger,FL,0,0,825,Doctor Visit,No,Indemnity
+WC0956,49,M,Construction,Burn,Finger,MI,10,1,1565,Emergency,No,Indemnity
+WC0957,20,M,Construction,Laceration,Arm,PA,4,1,1527,Urgent Care,No,Medical Only
+WC0958,44,M,Manufacturing,Contusion,Neck,TX,0,1,585,Doctor Visit,No,Indemnity
+WC0959,46,F,Office,Burn,Knee,IL,2,0,664,Emergency,No,Medical Only
+WC0960,49,M,Construction,Contusion,Ankle,PA,0,0,2124,Urgent Care,Yes,Indemnity
+WC0961,67,F,Office,Contusion,Eye,IL,6,0,1800,Doctor Visit,Yes,Indemnity
+WC0962,68,M,Hospitality,Fracture,Hand,TX,7,1,1087,Doctor Visit,No,Medical Only
+WC0963,36,M,Retail,Strain,Back,OH,0,0,1202,Physical Therapy,No,Indemnity
+WC0964,38,M,Transportation,Fracture,Back,FL,3,1,847,Doctor Visit,No,Indemnity
+WC0965,22,M,Retail,Contusion,Head,GA,8,1,1272,Urgent Care,No,Indemnity
+WC0966,35,F,Healthcare,Laceration,Wrist,OH,13,1,813,Physical Therapy,Yes,Indemnity
+WC0967,45,M,Retail,Burn,Head,OH,3,0,300,Physical Therapy,No,Indemnity
+WC0968,59,M,Retail,Amputation,Knee,NC,15,0,571,Emergency,No,Indemnity
+WC0969,39,F,Construction,Crush,Hand,CA,3,1,1108,Emergency,Yes,Indemnity
+WC0970,38,M,Manufacturing,Strain,Back,MI,2,0,647,Doctor Visit,No,Medical Only
+WC0971,23,M,Manufacturing,Burn,Hand,PA,9,1,1073,Doctor Visit,No,Medical Only
+WC0972,18,F,Retail,Strain,Eye,PA,3,2,670,Physical Therapy,Yes,Indemnity
+WC0973,22,F,Construction,Burn,Ankle,PA,3,0,787,Doctor Visit,No,Medical Only
+WC0974,58,M,Hospitality,Crush,Finger,PA,3,1,1441,Doctor Visit,No,Indemnity
+WC0975,29,F,Office,Laceration,Hand,MI,9,0,1198,Surgery,No,Indemnity
+WC0976,43,F,Manufacturing,Concussion,Back,OH,8,0,1096,Doctor Visit,No,Indemnity
+WC0977,63,M,Construction,Concussion,Neck,MI,2,1,1451,Emergency,No,Medical Only
+WC0978,51,F,Hospitality,Strain,Knee,PA,2,0,1292,Physical Therapy,No,Medical Only
+WC0979,66,M,Transportation,Sprain,Arm,CA,3,0,1678,Urgent Care,Yes,Indemnity
+WC0980,31,M,Office,Fracture,Shoulder,NY,4,0,916,Physical Therapy,No,Indemnity
+WC0981,43,M,Manufacturing,Crush,Leg,TX,1,1,928,Surgery,No,Indemnity
+WC0982,62,M,Manufacturing,Sprain,Leg,PA,7,1,579,Doctor Visit,No,Medical Only
+WC0983,44,F,Construction,Crush,Shoulder,GA,3,0,928,Doctor Visit,No,Indemnity
+WC0984,26,M,Construction,Laceration,Hand,NY,2,1,1485,Doctor Visit,No,Indemnity
+WC0985,43,F,Transportation,Laceration,Knee,MI,0,0,1619,Urgent Care,No,Medical Only
+WC0986,64,F,Office,Amputation,Hand,GA,1,0,1484,Urgent Care,No,Indemnity
+WC0987,39,M,Healthcare,Contusion,Eye,GA,14,0,382,Doctor Visit,No,Medical Only
+WC0988,64,F,Hospitality,Burn,Eye,IL,1,0,1533,Physical Therapy,Yes,Indemnity
+WC0989,47,M,Healthcare,Burn,Eye,GA,0,1,364,Doctor Visit,No,Indemnity
+WC0990,60,M,Retail,Laceration,Arm,PA,3,1,1459,Emergency,Yes,Medical Only
+WC0991,65,F,Manufacturing,Strain,Knee,IL,1,0,952,Doctor Visit,No,Medical Only
+WC0992,34,M,Warehouse,Sprain,Head,NC,0,0,1381,Physical Therapy,No,Medical Only
+WC0993,43,M,Construction,Concussion,Head,OH,1,0,567,Doctor Visit,Yes,Indemnity
+WC0994,53,M,Warehouse,Crush,Shoulder,GA,3,0,1568,Doctor Visit,No,Medical Only
+WC0995,18,M,Transportation,Sprain,Eye,CA,4,0,514,Physical Therapy,No,Indemnity
+WC0996,25,M,Construction,Strain,Eye,TX,2,1,832,Doctor Visit,No,Indemnity
+WC0997,66,M,Retail,Burn,Hand,GA,2,0,700,Urgent Care,No,Indemnity
+WC0998,52,F,Hospitality,Sprain,Wrist,NC,16,1,398,Physical Therapy,Yes,Medical Only
+WC0999,69,M,Healthcare,Concussion,Back,FL,2,1,1137,Emergency,No,Medical Only
+WC1000,32,M,Hospitality,Fracture,Neck,MI,1,1,1822,Surgery,No,Indemnity
